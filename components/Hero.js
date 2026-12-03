@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 
 "use client";
 
@@ -7,6 +8,12 @@ import { Arrow, ChevL, ChevR, Leaf } from "./Icons";
 const API_URL =
   process.env.NEXT_PUBLIC_API_URL || "http://127.0.0.1:5000";
 
+=======
+"use client";
+import { useEffect, useState } from "react";
+import { Arrow, ChevL, ChevR, Leaf } from "./Icons";
+
+>>>>>>> 00f052e0bb8777975238adc26112ba7840b44311
 const slides = [
   {
     eyebrow: "THE ART OF NATURAL LIVING",
@@ -37,6 +44,7 @@ const slides = [
 export default function Hero() {
   const [i, setI] = useState(0);
   const [paused, setPaused] = useState(false);
+<<<<<<< HEAD
   const [enabled, setEnabled] = useState(true);
 
   // Get Hero Banner visibility from Flask backend
@@ -94,12 +102,22 @@ export default function Hero() {
 
   const s = slides[i];
 
+=======
+  useEffect(() => {
+    if (paused) return;
+    const t = setInterval(() => setI((x) => (x + 1) % slides.length), 5000);
+    return () => clearInterval(t);
+  }, [paused]);
+  const go = (d) => setI((x) => (x + d + slides.length) % slides.length);
+  const s = slides[i];
+>>>>>>> 00f052e0bb8777975238adc26112ba7840b44311
   return (
     <section
       onMouseEnter={() => setPaused(true)}
       onMouseLeave={() => setPaused(false)}
       className="relative overflow-hidden bg-gradient-to-r from-cream via-[#eaf0d6] to-[#a8c07a]"
     >
+<<<<<<< HEAD
       {/* Background banner image */}
       <div
         className="absolute inset-y-0 right-0 w-full md:w-[70%]"
@@ -108,6 +126,14 @@ export default function Hero() {
             "linear-gradient(to right, transparent, #000 40%)",
           maskImage:
             "linear-gradient(to right, transparent, #000 40%)",
+=======
+      {/* basket image with soft fade on its left edge */}
+      <div
+        className="absolute inset-y-0 right-0 w-full md:w-[70%]"
+        style={{
+          WebkitMaskImage: "linear-gradient(to right, transparent, #000 40%)",
+          maskImage: "linear-gradient(to right, transparent, #000 40%)",
+>>>>>>> 00f052e0bb8777975238adc26112ba7840b44311
         }}
       >
         <img
@@ -116,6 +142,7 @@ export default function Hero() {
           alt="Banana fibre tote"
           className="h-full w-full animate-[heroText_1s_ease-out_both] object-cover object-center opacity-left"
         />
+<<<<<<< HEAD
 
         <div className="absolute inset-0 bg-gradient-to-r from-cream via-cream/40 to-cream/10 md:hidden" />
 
@@ -125,32 +152,55 @@ export default function Hero() {
       <Leaf className="absolute bottom-3 left-[44%] hidden h-10 w-10 animate-sway md:block" />
 
       {/* Hero content */}
+=======
+        <div className="absolute inset-0 bg-gradient-to-r from-cream via-cream/40 to-cream/10 md:hidden" />
+        <div className="absolute inset-0 hidden bg-gradient-to-r from-cream via-cream/40 to-transparent md:block" />
+      </div>
+      <Leaf className="absolute bottom-3 left-[44%] hidden h-10 w-10 animate-sway md:block" />
+
+>>>>>>> 00f052e0bb8777975238adc26112ba7840b44311
       <div className="container-x relative flex min-h-[270px] items-center md:min-h-[330px]">
         <div key={i} className="max-w-[420px] py-10">
           <p className="animate-heroText text-xs font-semibold tracking-[.12em] text-forest-dark [animation-delay:.05s]">
             {s.eyebrow}
           </p>
+<<<<<<< HEAD
 
+=======
+>>>>>>> 00f052e0bb8777975238adc26112ba7840b44311
           <h1 className="mt-2 animate-heroText font-serif text-[40px] font-bold leading-[1.05] text-forest md:text-[52px] [animation-delay:.15s]">
             {s.h[0]}
             <br />
             {s.h[1]}
           </h1>
+<<<<<<< HEAD
 
           <p className="mt-4 max-w-[340px] animate-heroText text-sm leading-relaxed text-forest-dark/90 [animation-delay:.3s]">
             {s.p}
           </p>
 
+=======
+          <p className="mt-4 max-w-[340px] animate-heroText text-sm leading-relaxed text-forest-dark/90 [animation-delay:.3s]">
+            {s.p}
+          </p>
+>>>>>>> 00f052e0bb8777975238adc26112ba7840b44311
           <a
             href="#categories"
             className="btn-gold mt-5 animate-heroText [animation-delay:.45s]"
           >
+<<<<<<< HEAD
             Explore Collection
             <Arrow className="h-4 w-4" />
           </a>
         </div>
 
         {/* Discount badge */}
+=======
+            Explore Collection <Arrow className="h-4 w-4" />
+          </a>
+        </div>
+
+>>>>>>> 00f052e0bb8777975238adc26112ba7840b44311
         <div
           key={`b${i}`}
           className="absolute left-[42%] top-1/2 hidden -translate-y-1/2 animate-float md:block"
@@ -160,6 +210,7 @@ export default function Hero() {
               <div className="text-[10px] font-semibold tracking-widest">
                 UP TO
               </div>
+<<<<<<< HEAD
 
               <div className="font-serif text-[34px] font-bold leading-none">
                 {s.off}%
@@ -168,12 +219,21 @@ export default function Hero() {
               <div className="text-[13px] font-bold tracking-wider">
                 OFF
               </div>
+=======
+              <div className="font-serif text-[34px] font-bold leading-none">
+                {s.off}%
+              </div>
+              <div className="text-[13px] font-bold tracking-wider">OFF</div>
+>>>>>>> 00f052e0bb8777975238adc26112ba7840b44311
             </div>
           </div>
         </div>
       </div>
 
+<<<<<<< HEAD
       {/* Previous button */}
+=======
+>>>>>>> 00f052e0bb8777975238adc26112ba7840b44311
       <button
         aria-label="Previous slide"
         onClick={() => go(-1)}
@@ -181,8 +241,11 @@ export default function Hero() {
       >
         <ChevL className="h-5 w-5" />
       </button>
+<<<<<<< HEAD
 
       {/* Next button */}
+=======
+>>>>>>> 00f052e0bb8777975238adc26112ba7840b44311
       <button
         aria-label="Next slide"
         onClick={() => go(1)}
@@ -190,19 +253,26 @@ export default function Hero() {
       >
         <ChevR className="h-5 w-5" />
       </button>
+<<<<<<< HEAD
 
       {/* Slide indicators */}
+=======
+>>>>>>> 00f052e0bb8777975238adc26112ba7840b44311
       <div className="absolute bottom-3 left-1/2 flex -translate-x-1/2 gap-2.5">
         {slides.map((_, n) => (
           <button
             key={n}
             aria-label={`Slide ${n + 1}`}
             onClick={() => setI(n)}
+<<<<<<< HEAD
             className={`h-3 rounded-full border border-white transition-all duration-300 ${
               n === i
                 ? "w-7 bg-white"
                 : "w-3 bg-transparent"
             }`}
+=======
+            className={`h-3 rounded-full border border-white transition-all duration-300 ${n === i ? "w-7 bg-white" : "w-3 bg-transparent"}`}
+>>>>>>> 00f052e0bb8777975238adc26112ba7840b44311
           />
         ))}
       </div>

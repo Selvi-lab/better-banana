@@ -239,7 +239,11 @@ function DealsOfDay() {
 }),
 "[project]/components/Header.js [app-ssr] (ecmascript)", ((__turbopack_context__, module, exports) => {
 
+<<<<<<< HEAD
 var e = new Error("Could not parse module '[project]/components/Header.js'\n\nExpression expected");
+=======
+var e = new Error("Could not parse module '[project]/components/Header.js'\n\nExpected ',', got ':'");
+>>>>>>> 00f052e0bb8777975238adc26112ba7840b44311
 e.code = 'MODULE_UNPARSABLE';
 throw e;
 }),
@@ -1210,7 +1214,11 @@ function Newsletter() {
                     className: "absolute -right-2 -top-1 h-16 w-16 rotate-45 animate-sway opacity-80"
                 }, void 0, false, {
                     fileName: "[project]/components/Newsletter.js",
+<<<<<<< HEAD
                     lineNumber: 15,
+=======
+                    lineNumber: 12,
+>>>>>>> 00f052e0bb8777975238adc26112ba7840b44311
                     columnNumber: 9
                 }, this),
                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -1220,7 +1228,11 @@ function Newsletter() {
                             className: "absolute -left-1 top-0 hidden h-14 w-14 animate-float md:block"
                         }, void 0, false, {
                             fileName: "[project]/components/Newsletter.js",
+<<<<<<< HEAD
                             lineNumber: 17,
+=======
+                            lineNumber: 14,
+>>>>>>> 00f052e0bb8777975238adc26112ba7840b44311
                             columnNumber: 11
                         }, this),
                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -1231,7 +1243,11 @@ function Newsletter() {
                                     children: "Join Our Green Community"
                                 }, void 0, false, {
                                     fileName: "[project]/components/Newsletter.js",
+<<<<<<< HEAD
                                     lineNumber: 19,
+=======
+                                    lineNumber: 16,
+>>>>>>> 00f052e0bb8777975238adc26112ba7840b44311
                                     columnNumber: 13
                                 }, this),
                                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("p", {
@@ -1239,13 +1255,21 @@ function Newsletter() {
                                     children: "Get exclusive offers and updates on sustainable living."
                                 }, void 0, false, {
                                     fileName: "[project]/components/Newsletter.js",
+<<<<<<< HEAD
                                     lineNumber: 22,
+=======
+                                    lineNumber: 17,
+>>>>>>> 00f052e0bb8777975238adc26112ba7840b44311
                                     columnNumber: 13
                                 }, this)
                             ]
                         }, void 0, true, {
                             fileName: "[project]/components/Newsletter.js",
+<<<<<<< HEAD
                             lineNumber: 18,
+=======
+                            lineNumber: 15,
+>>>>>>> 00f052e0bb8777975238adc26112ba7840b44311
                             columnNumber: 11
                         }, this),
                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("form", {
@@ -1259,7 +1283,11 @@ function Newsletter() {
                                 children: "Thank you for subscribing! 🌿"
                             }, void 0, false, {
                                 fileName: "[project]/components/Newsletter.js",
+<<<<<<< HEAD
                                 lineNumber: 34,
+=======
+                                lineNumber: 21,
+>>>>>>> 00f052e0bb8777975238adc26112ba7840b44311
                                 columnNumber: 15
                             }, this) : /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["Fragment"], {
                                 children: [
@@ -1272,7 +1300,11 @@ function Newsletter() {
                                         className: "min-w-0 flex-1 rounded-l bg-cream px-4 py-2.5 text-xs text-forest-dark outline-none"
                                     }, void 0, false, {
                                         fileName: "[project]/components/Newsletter.js",
+<<<<<<< HEAD
                                         lineNumber: 39,
+=======
+                                        lineNumber: 24,
+>>>>>>> 00f052e0bb8777975238adc26112ba7840b44311
                                         columnNumber: 17
                                     }, this),
                                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("button", {
@@ -1280,24 +1312,40 @@ function Newsletter() {
                                         children: "SUBSCRIBE"
                                     }, void 0, false, {
                                         fileName: "[project]/components/Newsletter.js",
+<<<<<<< HEAD
                                         lineNumber: 47,
+=======
+                                        lineNumber: 25,
+>>>>>>> 00f052e0bb8777975238adc26112ba7840b44311
                                         columnNumber: 17
                                     }, this)
                                 ]
                             }, void 0, true, {
                                 fileName: "[project]/components/Newsletter.js",
+<<<<<<< HEAD
                                 lineNumber: 38,
+=======
+                                lineNumber: 23,
+>>>>>>> 00f052e0bb8777975238adc26112ba7840b44311
                                 columnNumber: 15
                             }, this)
                         }, void 0, false, {
                             fileName: "[project]/components/Newsletter.js",
+<<<<<<< HEAD
                             lineNumber: 26,
+=======
+                            lineNumber: 19,
+>>>>>>> 00f052e0bb8777975238adc26112ba7840b44311
                             columnNumber: 11
                         }, this)
                     ]
                 }, void 0, true, {
                     fileName: "[project]/components/Newsletter.js",
+<<<<<<< HEAD
                     lineNumber: 16,
+=======
+                    lineNumber: 13,
+>>>>>>> 00f052e0bb8777975238adc26112ba7840b44311
                     columnNumber: 9
                 }, this)
             ]
@@ -1338,10 +1386,17 @@ function ProductCard({ p, compact = false }) {
     const { wishlist, toggleWish, addToCart } = (0, __TURBOPACK__imported__module__$5b$project$5d2f$components$2f$Store$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["useStore"])();
     const liked = wishlist.includes(p.id);
     return /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("article", {
+<<<<<<< HEAD
         className: `card group relative flex h-[175px] shrink-0 snap-start items-center gap-4 p-5 ${compact ? "w-[255px]" : "w-[290px] min-w-[255px] sm:w-[calc(25%-9px)]"}`,
         children: [
             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
                 className: "h-[100px] w-[100px] shrink-0 overflow-hidden rounded-lg bg-cream",
+=======
+        className: `card group relative flex shrink-0 snap-start items-center gap-3 p-3 ${compact ? "w-[255px]" : "w-[290px] sm:w-[calc(25%-9px)] min-w-[255px]"}`,
+        children: [
+            /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
+                className: "h-[88px] w-[78px] shrink-0 overflow-hidden rounded-lg bg-cream",
+>>>>>>> 00f052e0bb8777975238adc26112ba7840b44311
                 children: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("img", {
                     src: imgSrc(p.img),
                     alt: p.name,
@@ -1352,23 +1407,39 @@ function ProductCard({ p, compact = false }) {
                     className: "h-full w-full object-cover transition duration-500 group-hover:scale-110"
                 }, void 0, false, {
                     fileName: "[project]/components/ProductCard.js",
+<<<<<<< HEAD
                     lineNumber: 27,
+=======
+                    lineNumber: 21,
+>>>>>>> 00f052e0bb8777975238adc26112ba7840b44311
                     columnNumber: 9
                 }, this)
             }, void 0, false, {
                 fileName: "[project]/components/ProductCard.js",
+<<<<<<< HEAD
                 lineNumber: 26,
+=======
+                lineNumber: 20,
+>>>>>>> 00f052e0bb8777975238adc26112ba7840b44311
                 columnNumber: 7
             }, this),
             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
                 className: "min-w-0 flex-1",
                 children: [
                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("h3", {
+<<<<<<< HEAD
                         className: "line-clamp-3 text-[12px] font-semibold leading-snug text-forest-dark",
                         children: p.name
                     }, void 0, false, {
                         fileName: "[project]/components/ProductCard.js",
                         lineNumber: 40,
+=======
+                        className: "text-[12px] font-semibold leading-snug text-forest-dark",
+                        children: p.name
+                    }, void 0, false, {
+                        fileName: "[project]/components/ProductCard.js",
+                        lineNumber: 32,
+>>>>>>> 00f052e0bb8777975238adc26112ba7840b44311
                         columnNumber: 9
                     }, this),
                     p.rating && /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -1378,12 +1449,20 @@ function ProductCard({ p, compact = false }) {
                                 className: "flex text-gold",
                                 children: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$components$2f$Icons$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["Star"], {}, void 0, false, {
                                     fileName: "[project]/components/ProductCard.js",
+<<<<<<< HEAD
                                     lineNumber: 47,
+=======
+                                    lineNumber: 38,
+>>>>>>> 00f052e0bb8777975238adc26112ba7840b44311
                                     columnNumber: 15
                                 }, this)
                             }, void 0, false, {
                                 fileName: "[project]/components/ProductCard.js",
+<<<<<<< HEAD
                                 lineNumber: 46,
+=======
+                                lineNumber: 37,
+>>>>>>> 00f052e0bb8777975238adc26112ba7840b44311
                                 columnNumber: 13
                             }, this),
                             p.rating,
@@ -1395,13 +1474,21 @@ function ProductCard({ p, compact = false }) {
                                 ]
                             }, void 0, true, {
                                 fileName: "[project]/components/ProductCard.js",
+<<<<<<< HEAD
                                 lineNumber: 50,
+=======
+                                lineNumber: 41,
+>>>>>>> 00f052e0bb8777975238adc26112ba7840b44311
                                 columnNumber: 27
                             }, this)
                         ]
                     }, void 0, true, {
                         fileName: "[project]/components/ProductCard.js",
+<<<<<<< HEAD
                         lineNumber: 45,
+=======
+                        lineNumber: 36,
+>>>>>>> 00f052e0bb8777975238adc26112ba7840b44311
                         columnNumber: 11
                     }, this),
                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -1415,7 +1502,11 @@ function ProductCard({ p, compact = false }) {
                                 ]
                             }, void 0, true, {
                                 fileName: "[project]/components/ProductCard.js",
+<<<<<<< HEAD
                                 lineNumber: 55,
+=======
+                                lineNumber: 45,
+>>>>>>> 00f052e0bb8777975238adc26112ba7840b44311
                                 columnNumber: 11
                             }, this),
                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {
@@ -1426,7 +1517,11 @@ function ProductCard({ p, compact = false }) {
                                 ]
                             }, void 0, true, {
                                 fileName: "[project]/components/ProductCard.js",
+<<<<<<< HEAD
                                 lineNumber: 58,
+=======
+                                lineNumber: 48,
+>>>>>>> 00f052e0bb8777975238adc26112ba7840b44311
                                 columnNumber: 11
                             }, this),
                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {
@@ -1437,13 +1532,21 @@ function ProductCard({ p, compact = false }) {
                                 ]
                             }, void 0, true, {
                                 fileName: "[project]/components/ProductCard.js",
+<<<<<<< HEAD
                                 lineNumber: 61,
+=======
+                                lineNumber: 51,
+>>>>>>> 00f052e0bb8777975238adc26112ba7840b44311
                                 columnNumber: 11
                             }, this)
                         ]
                     }, void 0, true, {
                         fileName: "[project]/components/ProductCard.js",
+<<<<<<< HEAD
                         lineNumber: 54,
+=======
+                        lineNumber: 44,
+>>>>>>> 00f052e0bb8777975238adc26112ba7840b44311
                         columnNumber: 9
                     }, this),
                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("button", {
@@ -1452,13 +1555,21 @@ function ProductCard({ p, compact = false }) {
                         children: "+ Add to cart"
                     }, void 0, false, {
                         fileName: "[project]/components/ProductCard.js",
+<<<<<<< HEAD
                         lineNumber: 66,
+=======
+                        lineNumber: 55,
+>>>>>>> 00f052e0bb8777975238adc26112ba7840b44311
                         columnNumber: 9
                     }, this)
                 ]
             }, void 0, true, {
                 fileName: "[project]/components/ProductCard.js",
+<<<<<<< HEAD
                 lineNumber: 39,
+=======
+                lineNumber: 31,
+>>>>>>> 00f052e0bb8777975238adc26112ba7840b44311
                 columnNumber: 7
             }, this),
             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("button", {
@@ -1472,23 +1583,39 @@ function ProductCard({ p, compact = false }) {
                         filled: liked
                     }, void 0, false, {
                         fileName: "[project]/components/ProductCard.js",
+<<<<<<< HEAD
                         lineNumber: 86,
+=======
+                        lineNumber: 71,
+>>>>>>> 00f052e0bb8777975238adc26112ba7840b44311
                         columnNumber: 11
                     }, this)
                 }, String(liked), false, {
                     fileName: "[project]/components/ProductCard.js",
+<<<<<<< HEAD
                     lineNumber: 82,
+=======
+                    lineNumber: 67,
+>>>>>>> 00f052e0bb8777975238adc26112ba7840b44311
                     columnNumber: 9
                 }, this)
             }, void 0, false, {
                 fileName: "[project]/components/ProductCard.js",
+<<<<<<< HEAD
                 lineNumber: 75,
+=======
+                lineNumber: 62,
+>>>>>>> 00f052e0bb8777975238adc26112ba7840b44311
                 columnNumber: 7
             }, this)
         ]
     }, void 0, true, {
         fileName: "[project]/components/ProductCard.js",
+<<<<<<< HEAD
         lineNumber: 18,
+=======
+        lineNumber: 17,
+>>>>>>> 00f052e0bb8777975238adc26112ba7840b44311
         columnNumber: 5
     }, this);
 }
@@ -1772,9 +1899,13 @@ const arrivals = [
     "macrame.jpg",
     "storage-basket.jpg",
     "tray.jpg",
+<<<<<<< HEAD
     "handbag-new.jpg",
     "mat-new.jpg",
     "coaster-set.jpg"
+=======
+    "handbag-new.jpg"
+>>>>>>> 00f052e0bb8777975238adc26112ba7840b44311
 ];
 const reviews = [
     {
@@ -1785,7 +1916,11 @@ const reviews = [
     {
         n: "Ravi N",
         t: "“Perfect for a sustainable living. Highly recommended!”",
+<<<<<<< HEAD
         img: "raju"
+=======
+        img: "ravi"
+>>>>>>> 00f052e0bb8777975238adc26112ba7840b44311
     },
     {
         n: "Vedha N",

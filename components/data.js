@@ -40,6 +40,7 @@ export const deals = [
     off: 33,
     img: "mat-new",
   },
+<<<<<<< HEAD
   {
     id: "d6",
     name: "tote with Banana Fibre",
@@ -48,6 +49,8 @@ export const deals = [
     off: 33,
     img: "tote",
   },
+=======
+>>>>>>> 00f052e0bb8777975238adc26112ba7840b44311
 ];
 export const categories = [
   { n: "Bags", s: "Carry nature", img: "bags" },
@@ -107,6 +110,7 @@ export const best = [
     img: "tray",
   },
 ];
+<<<<<<< HEAD
 export const arrivals = [
   { image: "basket-new.jpg", name: "Handwoven Basket" },
   { image: "macrame.jpg", name: "Macrame Wall Hanging" },
@@ -116,6 +120,10 @@ export const arrivals = [
   { image: "mat-new.jpg", name: "Woven Mat" },
   { image: "coaster-set.jpg", name: "Coaster Set" },
 ];
+=======
+export const arrivals = ["basket-new.jpg", "macrame.jpg", "storage-basket.jpg", "tray.jpg", "handbag-new.jpg","mat-new.jpg","coaster-set.jpg"];
+
+>>>>>>> 00f052e0bb8777975238adc26112ba7840b44311
 export const reviews = [
   {
     n: "Raju C",
@@ -138,6 +146,7 @@ export const reviews = [
     img: "vedha",
   },
 ];
+<<<<<<< HEAD
 
 /* =====================================================
    NEW: helpers (ProductCard um product page um use pannum)
@@ -165,3 +174,5 @@ export const allProducts = [...deals, ...best];
 
 export const getProductById = (id) =>
   allProducts.find((p) => String(p.id) === String(id));
+=======
+>>>>>>> 00f052e0bb8777975238adc26112ba7840b44311

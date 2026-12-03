@@ -11,6 +11,7 @@ import Testimonials from "@/components/Testimonials";
 import Newsletter from "@/components/Newsletter";
 import Footer from "@/components/Footer";
 import ScrollProgress from "@/components/ScrollProgress";
+<<<<<<< HEAD
 import LoginPopup from "@/components/LoginPopup";
 import SupportWidget from "@/components/SupportWidget";
 
@@ -18,6 +19,13 @@ import SupportWidget from "@/components/SupportWidget";
 export default function Home() {
   return (
     <>
+=======
+import { StoreProvider } from "@/components/Store";
+
+export default function Home() {
+  return (
+    <StoreProvider>
+>>>>>>> 00f052e0bb8777975238adc26112ba7840b44311
       <ScrollProgress />
       <TopBar />
       <Header />
@@ -30,6 +38,7 @@ export default function Home() {
         <PromoBanners />
         <NewArrivals />
         <Testimonials />
+<<<<<<< HEAD
       </main>
       <Footer />
 
@@ -39,5 +48,11 @@ export default function Home() {
       {/* Call / Message / Chatbot */}
       <SupportWidget />
     </>
+=======
+        <Newsletter />
+      </main>
+      <Footer />
+    </StoreProvider>
+>>>>>>> 00f052e0bb8777975238adc26112ba7840b44311
   );
 }

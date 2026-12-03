@@ -83,12 +83,20 @@ function RootLayout({ children }) {
             children: children
         }, void 0, false, {
             fileName: "[project]/app/layout.js",
+<<<<<<< HEAD
             lineNumber: 24,
+=======
+            lineNumber: 15,
+>>>>>>> 00f052e0bb8777975238adc26112ba7840b44311
             columnNumber: 7
         }, this)
     }, void 0, false, {
         fileName: "[project]/app/layout.js",
+<<<<<<< HEAD
         lineNumber: 23,
+=======
+        lineNumber: 14,
+>>>>>>> 00f052e0bb8777975238adc26112ba7840b44311
         columnNumber: 5
     }, this);
 }

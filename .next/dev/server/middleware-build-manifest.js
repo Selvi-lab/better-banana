@@ -3,14 +3,19 @@ globalThis.__BUILD_MANIFEST = {
     "/_app": []
   },
   "devFiles": [],
+<<<<<<< HEAD
   "polyfillFiles": [
     "static/chunks/node_modules_next_dist_build_polyfills_polyfill-nomodule.js"
   ],
+=======
+  "polyfillFiles": [],
+>>>>>>> 00f052e0bb8777975238adc26112ba7840b44311
   "lowPriorityFiles": [
     "static/development/_buildManifest.js",
     "static/development/_ssgManifest.js",
     "static/development/_clientMiddlewareManifest.js"
   ],
+<<<<<<< HEAD
   "rootMainFiles": [
     "static/chunks/[turbopack]_browser_dev_hmr-client_hmr-client_ts_0fb9-gqu7_t97._.js",
     "static/chunks/1daa_next_dist_compiled_react-dom_cjs_react-dom-client_development_0mp0cp_t-ezj9.js",
@@ -74,4 +79,9 @@ globalThis.__BUILD_MANIFEST = {
   },
   "pagesChunkGroupBootstrapParams": {},
   "chunkLoadingGlobal": "TURBOPACK"
+=======
+  "rootMainFiles": [],
+  "rootMainFilesTree": {},
+  "pagesChunkGroupBootstrapParams": {}
+>>>>>>> 00f052e0bb8777975238adc26112ba7840b44311
 };

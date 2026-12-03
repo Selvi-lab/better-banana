@@ -1,8 +1,12 @@
+<<<<<<< HEAD
 
+=======
+>>>>>>> 00f052e0bb8777975238adc26112ba7840b44311
 @tailwind base;
 @tailwind components;
 @tailwind utilities;
 
+<<<<<<< HEAD
 /* =================================
    1. GLOBAL STYLES
 ================================= */
@@ -67,11 +71,38 @@ section {
     scrollbar-width: none;
   }
 
+=======
+html {
+  scroll-behavior: smooth;
+}
+body {
+  @apply bg-cream font-sans text-forest-dark antialiased;
+  overflow-x: hidden;
+}
+
+@layer components {
+  .container-x {
+  @apply mx-auto w-full max-w-[1600px] px-4 sm:px-6 lg:px-14;
+}
+  .section-title {
+    @apply font-serif text-[28px] font-bold leading-tight text-forest-dark;
+  }
+  .btn-gold {
+    @apply inline-flex items-center gap-2 rounded bg-gold px-4 py-2 text-xs font-bold uppercase tracking-wide text-white transition hover:bg-[#d97d1c] hover:shadow-lg active:scale-95;
+  }
+  .card {
+    @apply rounded-xl bg-white/90 shadow-[0_2px_12px_rgba(27,82,51,.10)] transition duration-300 hover:-translate-y-1 hover:shadow-[0_10px_24px_rgba(27,82,51,.18)];
+  }
+  .no-scrollbar {
+    scrollbar-width: none;
+  }
+>>>>>>> 00f052e0bb8777975238adc26112ba7840b44311
   .no-scrollbar::-webkit-scrollbar {
     display: none;
   }
 }
 
+<<<<<<< HEAD
 .section-heading {
   width: 100%;
   text-align: center;
@@ -88,6 +119,9 @@ section {
    3. SCROLL REVEAL
 ================================= */
 
+=======
+/* Scroll reveal / section transition animations */
+>>>>>>> 00f052e0bb8777975238adc26112ba7840b44311
 .reveal {
   opacity: 0;
   transition:
@@ -96,6 +130,7 @@ section {
   transition-delay: var(--d, 0ms);
   will-change: transform, opacity;
 }
+<<<<<<< HEAD
 
 .reveal[data-v="up"] {
   transform: translateY(40px);
@@ -117,24 +152,49 @@ section {
   transform: scale(0.88);
 }
 
+=======
+.reveal[data-v="up"] {
+  transform: translateY(40px);
+}
+.reveal[data-v="down"] {
+  transform: translateY(-30px);
+}
+.reveal[data-v="left"] {
+  transform: translateX(-60px);
+}
+.reveal[data-v="right"] {
+  transform: translateX(60px);
+}
+.reveal[data-v="zoom"] {
+  transform: scale(0.88);
+}
+>>>>>>> 00f052e0bb8777975238adc26112ba7840b44311
 .reveal.in {
   opacity: 1;
   transform: none;
 }
 
+<<<<<<< HEAD
 /* =================================
    4. WIPE ANIMATION
 ================================= */
 
+=======
+/* wipe-in section divider that grows when section enters */
+>>>>>>> 00f052e0bb8777975238adc26112ba7840b44311
 .wipe {
   clip-path: inset(0 100% 0 0);
   transition: clip-path 1s cubic-bezier(0.2, 0.7, 0.2, 1);
 }
+<<<<<<< HEAD
 
+=======
+>>>>>>> 00f052e0bb8777975238adc26112ba7840b44311
 .wipe.in {
   clip-path: inset(0 0 0 0);
 }
 
+<<<<<<< HEAD
 /* =================================
    5. UNDERLINE ANIMATION
 ================================= */
@@ -145,10 +205,18 @@ section {
   transition: background-size 0.3s;
 }
 
+=======
+.underline-grow {
+  background: linear-gradient(currentColor, currentColor) left bottom/0 1px
+    no-repeat;
+  transition: background-size 0.3s;
+}
+>>>>>>> 00f052e0bb8777975238adc26112ba7840b44311
 .underline-grow:hover {
   background-size: 100% 1px;
 }
 
+<<<<<<< HEAD
 /* =================================
    6. TESTIMONIALS
 ================================= */
@@ -1165,6 +1233,8 @@ section {
    15. ACCESSIBILITY
 ================================= */
 
+=======
+>>>>>>> 00f052e0bb8777975238adc26112ba7840b44311
 @media (prefers-reduced-motion: reduce) {
   .reveal,
   .wipe {
@@ -1173,6 +1243,7 @@ section {
     clip-path: none !important;
     transition: none !important;
   }
+<<<<<<< HEAD
 
   .testimonial-track {
     animation: none !important;
@@ -1432,4 +1503,9 @@ section {
     max-width: 72px !important;
     flex-basis: 72px !important;
   }
+=======
+  * {
+    animation: none !important;
+  }
+>>>>>>> 00f052e0bb8777975238adc26112ba7840b44311
 }

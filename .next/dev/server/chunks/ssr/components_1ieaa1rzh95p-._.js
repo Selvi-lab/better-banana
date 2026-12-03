@@ -281,6 +281,7 @@ var __TURBOPACK__imported__module__$5b$project$5d2f$components$2f$Store$2e$js__$
 ;
 ;
 ;
+<<<<<<< HEAD
 // image files ah /public/categories/ folder la podunga
 const nav = [
     {
@@ -307,12 +308,42 @@ const nav = [
         name: "Stationery",
         img: "/categories/stationery.jpg"
     }
+=======
+const nav = [
+    [
+        "Bags",
+        __TURBOPACK__imported__module__$5b$project$5d2f$components$2f$Icons$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["BagI"]
+    ],
+    [
+        "Mats",
+        __TURBOPACK__imported__module__$5b$project$5d2f$components$2f$Icons$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["MatI"]
+    ],
+    [
+        "Décor",
+        __TURBOPACK__imported__module__$5b$project$5d2f$components$2f$Icons$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["HomeI"]
+    ],
+    [
+        "Fabrics",
+        __TURBOPACK__imported__module__$5b$project$5d2f$components$2f$Icons$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["Fabric"]
+    ],
+    [
+        "Yarn",
+        __TURBOPACK__imported__module__$5b$project$5d2f$components$2f$Icons$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["Yarn"]
+    ],
+    [
+        "Stationery",
+        __TURBOPACK__imported__module__$5b$project$5d2f$components$2f$Icons$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["Book"]
+    ]
+>>>>>>> 00f052e0bb8777975238adc26112ba7840b44311
 ];
 function Header() {
     const { wishlist, cart } = (0, __TURBOPACK__imported__module__$5b$project$5d2f$components$2f$Store$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["useStore"])();
     const [stuck, setStuck] = (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["useState"])(false);
     const [q, setQ] = (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["useState"])("");
+<<<<<<< HEAD
     const [active, setActive] = (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["useState"])("Bags");
+=======
+>>>>>>> 00f052e0bb8777975238adc26112ba7840b44311
     (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["useEffect"])(()=>{
         const f = ()=>setStuck(window.scrollY > 40);
         f();
@@ -334,6 +365,7 @@ function Header() {
                         children: [
                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {
                                 className: "grid h-12 w-12 place-items-center rounded-full border-2 border-forest bg-white text-forest transition-transform duration-500 hover:rotate-[360deg]",
+<<<<<<< HEAD
                                 children: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("img", {
                                     className: "h-6 w-6",
                                     src: "/banners/logo.png",
@@ -346,6 +378,18 @@ function Header() {
                             }, void 0, false, {
                                 fileName: "[project]/components/Header.js",
                                 lineNumber: 36,
+=======
+                                children: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$components$2f$Icons$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["LeafLogo"], {
+                                    className: "h-7 w-7"
+                                }, void 0, false, {
+                                    fileName: "[project]/components/Header.js",
+                                    lineNumber: 22,
+                                    columnNumber: 176
+                                }, this)
+                            }, void 0, false, {
+                                fileName: "[project]/components/Header.js",
+                                lineNumber: 22,
+>>>>>>> 00f052e0bb8777975238adc26112ba7840b44311
                                 columnNumber: 11
                             }, this),
                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {
@@ -356,7 +400,11 @@ function Header() {
                                         children: "BANANA FIBRE"
                                     }, void 0, false, {
                                         fileName: "[project]/components/Header.js",
+<<<<<<< HEAD
                                         lineNumber: 40,
+=======
+                                        lineNumber: 24,
+>>>>>>> 00f052e0bb8777975238adc26112ba7840b44311
                                         columnNumber: 13
                                     }, this),
                                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {
@@ -364,19 +412,31 @@ function Header() {
                                         children: "NATURE IN EVERY THREAD"
                                     }, void 0, false, {
                                         fileName: "[project]/components/Header.js",
+<<<<<<< HEAD
                                         lineNumber: 41,
+=======
+                                        lineNumber: 25,
+>>>>>>> 00f052e0bb8777975238adc26112ba7840b44311
                                         columnNumber: 13
                                     }, this)
                                 ]
                             }, void 0, true, {
                                 fileName: "[project]/components/Header.js",
+<<<<<<< HEAD
                                 lineNumber: 39,
+=======
+                                lineNumber: 23,
+>>>>>>> 00f052e0bb8777975238adc26112ba7840b44311
                                 columnNumber: 11
                             }, this)
                         ]
                     }, void 0, true, {
                         fileName: "[project]/components/Header.js",
+<<<<<<< HEAD
                         lineNumber: 35,
+=======
+                        lineNumber: 21,
+>>>>>>> 00f052e0bb8777975238adc26112ba7840b44311
                         columnNumber: 9
                     }, this),
                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("form", {
@@ -390,7 +450,11 @@ function Header() {
                                 className: "w-full rounded-full border border-forest/25 bg-white/80 py-2.5 pl-4 pr-10 text-xs outline-none transition focus:border-forest focus:shadow-[0_0_0_3px_rgba(27,82,51,.12)]"
                             }, void 0, false, {
                                 fileName: "[project]/components/Header.js",
+<<<<<<< HEAD
                                 lineNumber: 46,
+=======
+                                lineNumber: 29,
+>>>>>>> 00f052e0bb8777975238adc26112ba7840b44311
                                 columnNumber: 11
                             }, this),
                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("button", {
@@ -400,18 +464,31 @@ function Header() {
                                     className: "h-4 w-4"
                                 }, void 0, false, {
                                     fileName: "[project]/components/Header.js",
+<<<<<<< HEAD
                                     lineNumber: 53,
                                     columnNumber: 13
                                 }, this)
                             }, void 0, false, {
                                 fileName: "[project]/components/Header.js",
                                 lineNumber: 52,
+=======
+                                    lineNumber: 31,
+                                    columnNumber: 105
+                                }, this)
+                            }, void 0, false, {
+                                fileName: "[project]/components/Header.js",
+                                lineNumber: 31,
+>>>>>>> 00f052e0bb8777975238adc26112ba7840b44311
                                 columnNumber: 11
                             }, this)
                         ]
                     }, void 0, true, {
                         fileName: "[project]/components/Header.js",
+<<<<<<< HEAD
                         lineNumber: 45,
+=======
+                        lineNumber: 28,
+>>>>>>> 00f052e0bb8777975238adc26112ba7840b44311
                         columnNumber: 9
                     }, this),
                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -425,14 +502,23 @@ function Header() {
                                         className: "h-5 w-5"
                                     }, void 0, false, {
                                         fileName: "[project]/components/Header.js",
+<<<<<<< HEAD
                                         lineNumber: 59,
                                         columnNumber: 13
+=======
+                                        lineNumber: 34,
+                                        columnNumber: 98
+>>>>>>> 00f052e0bb8777975238adc26112ba7840b44311
                                     }, this),
                                     "Login"
                                 ]
                             }, void 0, true, {
                                 fileName: "[project]/components/Header.js",
+<<<<<<< HEAD
                                 lineNumber: 58,
+=======
+                                lineNumber: 34,
+>>>>>>> 00f052e0bb8777975238adc26112ba7840b44311
                                 columnNumber: 11
                             }, this),
                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("a", {
@@ -446,35 +532,59 @@ function Header() {
                                                 className: "h-5 w-5"
                                             }, void 0, false, {
                                                 fileName: "[project]/components/Header.js",
+<<<<<<< HEAD
                                                 lineNumber: 63,
                                                 columnNumber: 15
+=======
+                                                lineNumber: 35,
+                                                columnNumber: 124
+>>>>>>> 00f052e0bb8777975238adc26112ba7840b44311
                                             }, this),
                                             wishlist.length > 0 && /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {
                                                 className: `${badge} animate-pop`,
                                                 children: wishlist.length
                                             }, wishlist.length, false, {
                                                 fileName: "[project]/components/Header.js",
+<<<<<<< HEAD
                                                 lineNumber: 64,
                                                 columnNumber: 39
+=======
+                                                lineNumber: 35,
+                                                columnNumber: 177
+>>>>>>> 00f052e0bb8777975238adc26112ba7840b44311
                                             }, this)
                                         ]
                                     }, void 0, true, {
                                         fileName: "[project]/components/Header.js",
+<<<<<<< HEAD
                                         lineNumber: 62,
                                         columnNumber: 13
+=======
+                                        lineNumber: 35,
+                                        columnNumber: 97
+>>>>>>> 00f052e0bb8777975238adc26112ba7840b44311
                                     }, this),
                                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {
                                         className: "hidden md:inline",
                                         children: "Wishlist"
                                     }, void 0, false, {
                                         fileName: "[project]/components/Header.js",
+<<<<<<< HEAD
                                         lineNumber: 66,
                                         columnNumber: 13
+=======
+                                        lineNumber: 35,
+                                        columnNumber: 272
+>>>>>>> 00f052e0bb8777975238adc26112ba7840b44311
                                     }, this)
                                 ]
                             }, void 0, true, {
                                 fileName: "[project]/components/Header.js",
+<<<<<<< HEAD
                                 lineNumber: 61,
+=======
+                                lineNumber: 35,
+>>>>>>> 00f052e0bb8777975238adc26112ba7840b44311
                                 columnNumber: 11
                             }, this),
                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("a", {
@@ -488,46 +598,75 @@ function Header() {
                                                 className: "h-5 w-5"
                                             }, void 0, false, {
                                                 fileName: "[project]/components/Header.js",
+<<<<<<< HEAD
                                                 lineNumber: 70,
                                                 columnNumber: 15
+=======
+                                                lineNumber: 36,
+                                                columnNumber: 124
+>>>>>>> 00f052e0bb8777975238adc26112ba7840b44311
                                             }, this),
                                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {
                                                 className: `${badge} animate-pop`,
                                                 children: cart
                                             }, cart, false, {
                                                 fileName: "[project]/components/Header.js",
+<<<<<<< HEAD
                                                 lineNumber: 71,
                                                 columnNumber: 15
+=======
+                                                lineNumber: 36,
+                                                columnNumber: 152
+>>>>>>> 00f052e0bb8777975238adc26112ba7840b44311
                                             }, this)
                                         ]
                                     }, void 0, true, {
                                         fileName: "[project]/components/Header.js",
+<<<<<<< HEAD
                                         lineNumber: 69,
                                         columnNumber: 13
+=======
+                                        lineNumber: 36,
+                                        columnNumber: 97
+>>>>>>> 00f052e0bb8777975238adc26112ba7840b44311
                                     }, this),
                                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {
                                         className: "hidden md:inline",
                                         children: "Cart"
                                     }, void 0, false, {
                                         fileName: "[project]/components/Header.js",
+<<<<<<< HEAD
                                         lineNumber: 73,
                                         columnNumber: 13
+=======
+                                        lineNumber: 36,
+                                        columnNumber: 224
+>>>>>>> 00f052e0bb8777975238adc26112ba7840b44311
                                     }, this)
                                 ]
                             }, void 0, true, {
                                 fileName: "[project]/components/Header.js",
+<<<<<<< HEAD
                                 lineNumber: 68,
+=======
+                                lineNumber: 36,
+>>>>>>> 00f052e0bb8777975238adc26112ba7840b44311
                                 columnNumber: 11
                             }, this)
                         ]
                     }, void 0, true, {
                         fileName: "[project]/components/Header.js",
+<<<<<<< HEAD
                         lineNumber: 57,
+=======
+                        lineNumber: 33,
+>>>>>>> 00f052e0bb8777975238adc26112ba7840b44311
                         columnNumber: 9
                     }, this)
                 ]
             }, void 0, true, {
                 fileName: "[project]/components/Header.js",
+<<<<<<< HEAD
                 lineNumber: 34,
                 columnNumber: 7
             }, this),
@@ -570,12 +709,58 @@ function Header() {
             }, void 0, false, {
                 fileName: "[project]/components/Header.js",
                 lineNumber: 79,
+=======
+                lineNumber: 20,
+                columnNumber: 7
+            }, this),
+            /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("nav", {
+                className: "container-x no-scrollbar flex justify-start gap-8 overflow-x-auto pb-2.5 md:justify-center md:gap-10",
+                children: nav.map(([n, Ic])=>/*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("a", {
+                        href: "#",
+                        className: "group flex shrink-0 items-center gap-2 text-xs font-medium text-forest-dark",
+                        children: [
+                            /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {
+                                className: "text-gold transition-transform duration-300 group-hover:-translate-y-0.5 group-hover:scale-125",
+                                children: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])(Ic, {
+                                    className: "h-5 w-5"
+                                }, void 0, false, {
+                                    fileName: "[project]/components/Header.js",
+                                    lineNumber: 42,
+                                    columnNumber: 126
+                                }, this)
+                            }, void 0, false, {
+                                fileName: "[project]/components/Header.js",
+                                lineNumber: 42,
+                                columnNumber: 13
+                            }, this),
+                            /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {
+                                className: "underline-grow",
+                                children: n
+                            }, void 0, false, {
+                                fileName: "[project]/components/Header.js",
+                                lineNumber: 43,
+                                columnNumber: 13
+                            }, this)
+                        ]
+                    }, n, true, {
+                        fileName: "[project]/components/Header.js",
+                        lineNumber: 41,
+                        columnNumber: 11
+                    }, this))
+            }, void 0, false, {
+                fileName: "[project]/components/Header.js",
+                lineNumber: 39,
+>>>>>>> 00f052e0bb8777975238adc26112ba7840b44311
                 columnNumber: 7
             }, this)
         ]
     }, void 0, true, {
         fileName: "[project]/components/Header.js",
+<<<<<<< HEAD
         lineNumber: 33,
+=======
+        lineNumber: 19,
+>>>>>>> 00f052e0bb8777975238adc26112ba7840b44311
         columnNumber: 5
     }, this);
 }
@@ -650,15 +835,23 @@ function Hero() {
         className: "relative overflow-hidden bg-gradient-to-r from-cream via-[#eaf0d6] to-[#a8c07a]",
         children: [
             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
+<<<<<<< HEAD
                 className: "absolute inset-y-0 right-0 w-full md:w-[70%]",
                 style: {
                     WebkitMaskImage: "linear-gradient(to right, transparent, #000 40%)",
                     maskImage: "linear-gradient(to right, transparent, #000 40%)"
+=======
+                className: "absolute inset-y-2 right-2 w-full md:w-[68%]",
+                style: {
+                    WebkitMaskImage: "linear-gradient(to right, transparent, #000 70%)",
+                    maskImage: "linear-gradient(to right, transparent, #000 70%)"
+>>>>>>> 00f052e0bb8777975238adc26112ba7840b44311
                 },
                 children: [
                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("img", {
                         src: "/banners/hero.jpg",
                         alt: "Banana fibre tote",
+<<<<<<< HEAD
                         className: "h-full w-full animate-[heroText_1s_ease-out_both] object-cover object-center opacity-left"
                     }, i, false, {
                         fileName: "[project]/components/Hero.js",
@@ -670,26 +863,51 @@ function Hero() {
                     }, void 0, false, {
                         fileName: "[project]/components/Hero.js",
                         lineNumber: 62,
+=======
+                        className: "h-full w-full animate-[heroText_1s_ease-out_both] object-cover object-center opacity-right"
+                    }, i, false, {
+                        fileName: "[project]/components/Hero.js",
+                        lineNumber: 27,
+                        columnNumber: 9
+                    }, this),
+                    /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
+                        className: "absolute inset-0 bg-gradient-to-r from-cream via-cream/75 to-cream/10 md:hidden"
+                    }, void 0, false, {
+                        fileName: "[project]/components/Hero.js",
+                        lineNumber: 28,
+>>>>>>> 00f052e0bb8777975238adc26112ba7840b44311
                         columnNumber: 9
                     }, this),
                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
                         className: "absolute inset-0 hidden bg-gradient-to-r from-cream via-cream/40 to-transparent md:block"
                     }, void 0, false, {
                         fileName: "[project]/components/Hero.js",
+<<<<<<< HEAD
                         lineNumber: 63,
+=======
+                        lineNumber: 29,
+>>>>>>> 00f052e0bb8777975238adc26112ba7840b44311
                         columnNumber: 9
                     }, this)
                 ]
             }, void 0, true, {
                 fileName: "[project]/components/Hero.js",
+<<<<<<< HEAD
                 lineNumber: 49,
+=======
+                lineNumber: 26,
+>>>>>>> 00f052e0bb8777975238adc26112ba7840b44311
                 columnNumber: 7
             }, this),
             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$components$2f$Icons$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["Leaf"], {
                 className: "absolute bottom-3 left-[44%] hidden h-10 w-10 animate-sway md:block"
             }, void 0, false, {
                 fileName: "[project]/components/Hero.js",
+<<<<<<< HEAD
                 lineNumber: 65,
+=======
+                lineNumber: 31,
+>>>>>>> 00f052e0bb8777975238adc26112ba7840b44311
                 columnNumber: 7
             }, this),
             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -703,7 +921,11 @@ function Hero() {
                                 children: s.eyebrow
                             }, void 0, false, {
                                 fileName: "[project]/components/Hero.js",
+<<<<<<< HEAD
                                 lineNumber: 69,
+=======
+                                lineNumber: 35,
+>>>>>>> 00f052e0bb8777975238adc26112ba7840b44311
                                 columnNumber: 11
                             }, this),
                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("h1", {
@@ -712,14 +934,23 @@ function Hero() {
                                     s.h[0],
                                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("br", {}, void 0, false, {
                                         fileName: "[project]/components/Hero.js",
+<<<<<<< HEAD
                                         lineNumber: 74,
                                         columnNumber: 13
+=======
+                                        lineNumber: 36,
+                                        columnNumber: 155
+>>>>>>> 00f052e0bb8777975238adc26112ba7840b44311
                                     }, this),
                                     s.h[1]
                                 ]
                             }, void 0, true, {
                                 fileName: "[project]/components/Hero.js",
+<<<<<<< HEAD
                                 lineNumber: 72,
+=======
+                                lineNumber: 36,
+>>>>>>> 00f052e0bb8777975238adc26112ba7840b44311
                                 columnNumber: 11
                             }, this),
                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("p", {
@@ -727,7 +958,11 @@ function Hero() {
                                 children: s.p
                             }, void 0, false, {
                                 fileName: "[project]/components/Hero.js",
+<<<<<<< HEAD
                                 lineNumber: 77,
+=======
+                                lineNumber: 37,
+>>>>>>> 00f052e0bb8777975238adc26112ba7840b44311
                                 columnNumber: 11
                             }, this),
                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("a", {
@@ -739,19 +974,32 @@ function Hero() {
                                         className: "h-4 w-4"
                                     }, void 0, false, {
                                         fileName: "[project]/components/Hero.js",
+<<<<<<< HEAD
                                         lineNumber: 84,
                                         columnNumber: 32
+=======
+                                        lineNumber: 38,
+                                        columnNumber: 118
+>>>>>>> 00f052e0bb8777975238adc26112ba7840b44311
                                     }, this)
                                 ]
                             }, void 0, true, {
                                 fileName: "[project]/components/Hero.js",
+<<<<<<< HEAD
                                 lineNumber: 80,
+=======
+                                lineNumber: 38,
+>>>>>>> 00f052e0bb8777975238adc26112ba7840b44311
                                 columnNumber: 11
                             }, this)
                         ]
                     }, i, true, {
                         fileName: "[project]/components/Hero.js",
+<<<<<<< HEAD
                         lineNumber: 68,
+=======
+                        lineNumber: 34,
+>>>>>>> 00f052e0bb8777975238adc26112ba7840b44311
                         columnNumber: 9
                     }, this),
                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -765,8 +1013,13 @@ function Hero() {
                                         children: "UP TO"
                                     }, void 0, false, {
                                         fileName: "[project]/components/Hero.js",
+<<<<<<< HEAD
                                         lineNumber: 94,
                                         columnNumber: 15
+=======
+                                        lineNumber: 43,
+                                        columnNumber: 18
+>>>>>>> 00f052e0bb8777975238adc26112ba7840b44311
                                     }, this),
                                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
                                         className: "font-serif text-[34px] font-bold leading-none",
@@ -776,37 +1029,63 @@ function Hero() {
                                         ]
                                     }, void 0, true, {
                                         fileName: "[project]/components/Hero.js",
+<<<<<<< HEAD
                                         lineNumber: 97,
                                         columnNumber: 15
+=======
+                                        lineNumber: 43,
+                                        columnNumber: 88
+>>>>>>> 00f052e0bb8777975238adc26112ba7840b44311
                                     }, this),
                                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
                                         className: "text-[13px] font-bold tracking-wider",
                                         children: "OFF"
                                     }, void 0, false, {
                                         fileName: "[project]/components/Hero.js",
+<<<<<<< HEAD
                                         lineNumber: 100,
                                         columnNumber: 15
+=======
+                                        lineNumber: 43,
+                                        columnNumber: 165
+>>>>>>> 00f052e0bb8777975238adc26112ba7840b44311
                                     }, this)
                                 ]
                             }, void 0, true, {
                                 fileName: "[project]/components/Hero.js",
+<<<<<<< HEAD
                                 lineNumber: 93,
+=======
+                                lineNumber: 43,
+>>>>>>> 00f052e0bb8777975238adc26112ba7840b44311
                                 columnNumber: 13
                             }, this)
                         }, void 0, false, {
                             fileName: "[project]/components/Hero.js",
+<<<<<<< HEAD
                             lineNumber: 92,
+=======
+                            lineNumber: 42,
+>>>>>>> 00f052e0bb8777975238adc26112ba7840b44311
                             columnNumber: 11
                         }, this)
                     }, `b${i}`, false, {
                         fileName: "[project]/components/Hero.js",
+<<<<<<< HEAD
                         lineNumber: 88,
+=======
+                        lineNumber: 41,
+>>>>>>> 00f052e0bb8777975238adc26112ba7840b44311
                         columnNumber: 9
                     }, this)
                 ]
             }, void 0, true, {
                 fileName: "[project]/components/Hero.js",
+<<<<<<< HEAD
                 lineNumber: 67,
+=======
+                lineNumber: 33,
+>>>>>>> 00f052e0bb8777975238adc26112ba7840b44311
                 columnNumber: 7
             }, this),
             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("button", {
@@ -817,12 +1096,21 @@ function Hero() {
                     className: "h-5 w-5"
                 }, void 0, false, {
                     fileName: "[project]/components/Hero.js",
+<<<<<<< HEAD
                     lineNumber: 111,
                     columnNumber: 9
                 }, this)
             }, void 0, false, {
                 fileName: "[project]/components/Hero.js",
                 lineNumber: 106,
+=======
+                    lineNumber: 48,
+                    columnNumber: 234
+                }, this)
+            }, void 0, false, {
+                fileName: "[project]/components/Hero.js",
+                lineNumber: 48,
+>>>>>>> 00f052e0bb8777975238adc26112ba7840b44311
                 columnNumber: 7
             }, this),
             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("button", {
@@ -833,12 +1121,21 @@ function Hero() {
                     className: "h-5 w-5"
                 }, void 0, false, {
                     fileName: "[project]/components/Hero.js",
+<<<<<<< HEAD
                     lineNumber: 118,
                     columnNumber: 9
                 }, this)
             }, void 0, false, {
                 fileName: "[project]/components/Hero.js",
                 lineNumber: 113,
+=======
+                    lineNumber: 49,
+                    columnNumber: 230
+                }, this)
+            }, void 0, false, {
+                fileName: "[project]/components/Hero.js",
+                lineNumber: 49,
+>>>>>>> 00f052e0bb8777975238adc26112ba7840b44311
                 columnNumber: 7
             }, this),
             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -849,18 +1146,31 @@ function Hero() {
                         className: `h-3 rounded-full border border-white transition-all duration-300 ${n === i ? "w-7 bg-white" : "w-3 bg-transparent"}`
                     }, n, false, {
                         fileName: "[project]/components/Hero.js",
+<<<<<<< HEAD
                         lineNumber: 122,
                         columnNumber: 11
                     }, this))
             }, void 0, false, {
                 fileName: "[project]/components/Hero.js",
                 lineNumber: 120,
+=======
+                        lineNumber: 51,
+                        columnNumber: 31
+                    }, this))
+            }, void 0, false, {
+                fileName: "[project]/components/Hero.js",
+                lineNumber: 50,
+>>>>>>> 00f052e0bb8777975238adc26112ba7840b44311
                 columnNumber: 7
             }, this)
         ]
     }, void 0, true, {
         fileName: "[project]/components/Hero.js",
+<<<<<<< HEAD
         lineNumber: 43,
+=======
+        lineNumber: 23,
+>>>>>>> 00f052e0bb8777975238adc26112ba7840b44311
         columnNumber: 5
     }, this);
 }
@@ -1547,7 +1857,11 @@ function Newsletter() {
                     className: "absolute -right-2 -top-1 h-16 w-16 rotate-45 animate-sway opacity-80"
                 }, void 0, false, {
                     fileName: "[project]/components/Newsletter.js",
+<<<<<<< HEAD
                     lineNumber: 15,
+=======
+                    lineNumber: 12,
+>>>>>>> 00f052e0bb8777975238adc26112ba7840b44311
                     columnNumber: 9
                 }, this),
                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -1557,7 +1871,11 @@ function Newsletter() {
                             className: "absolute -left-1 top-0 hidden h-14 w-14 animate-float md:block"
                         }, void 0, false, {
                             fileName: "[project]/components/Newsletter.js",
+<<<<<<< HEAD
                             lineNumber: 17,
+=======
+                            lineNumber: 14,
+>>>>>>> 00f052e0bb8777975238adc26112ba7840b44311
                             columnNumber: 11
                         }, this),
                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -1568,7 +1886,11 @@ function Newsletter() {
                                     children: "Join Our Green Community"
                                 }, void 0, false, {
                                     fileName: "[project]/components/Newsletter.js",
+<<<<<<< HEAD
                                     lineNumber: 19,
+=======
+                                    lineNumber: 16,
+>>>>>>> 00f052e0bb8777975238adc26112ba7840b44311
                                     columnNumber: 13
                                 }, this),
                                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("p", {
@@ -1576,13 +1898,21 @@ function Newsletter() {
                                     children: "Get exclusive offers and updates on sustainable living."
                                 }, void 0, false, {
                                     fileName: "[project]/components/Newsletter.js",
+<<<<<<< HEAD
                                     lineNumber: 22,
+=======
+                                    lineNumber: 17,
+>>>>>>> 00f052e0bb8777975238adc26112ba7840b44311
                                     columnNumber: 13
                                 }, this)
                             ]
                         }, void 0, true, {
                             fileName: "[project]/components/Newsletter.js",
+<<<<<<< HEAD
                             lineNumber: 18,
+=======
+                            lineNumber: 15,
+>>>>>>> 00f052e0bb8777975238adc26112ba7840b44311
                             columnNumber: 11
                         }, this),
                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("form", {
@@ -1596,7 +1926,11 @@ function Newsletter() {
                                 children: "Thank you for subscribing! 🌿"
                             }, void 0, false, {
                                 fileName: "[project]/components/Newsletter.js",
+<<<<<<< HEAD
                                 lineNumber: 34,
+=======
+                                lineNumber: 21,
+>>>>>>> 00f052e0bb8777975238adc26112ba7840b44311
                                 columnNumber: 15
                             }, this) : /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["Fragment"], {
                                 children: [
@@ -1609,7 +1943,11 @@ function Newsletter() {
                                         className: "min-w-0 flex-1 rounded-l bg-cream px-4 py-2.5 text-xs text-forest-dark outline-none"
                                     }, void 0, false, {
                                         fileName: "[project]/components/Newsletter.js",
+<<<<<<< HEAD
                                         lineNumber: 39,
+=======
+                                        lineNumber: 24,
+>>>>>>> 00f052e0bb8777975238adc26112ba7840b44311
                                         columnNumber: 17
                                     }, this),
                                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("button", {
@@ -1617,24 +1955,40 @@ function Newsletter() {
                                         children: "SUBSCRIBE"
                                     }, void 0, false, {
                                         fileName: "[project]/components/Newsletter.js",
+<<<<<<< HEAD
                                         lineNumber: 47,
+=======
+                                        lineNumber: 25,
+>>>>>>> 00f052e0bb8777975238adc26112ba7840b44311
                                         columnNumber: 17
                                     }, this)
                                 ]
                             }, void 0, true, {
                                 fileName: "[project]/components/Newsletter.js",
+<<<<<<< HEAD
                                 lineNumber: 38,
+=======
+                                lineNumber: 23,
+>>>>>>> 00f052e0bb8777975238adc26112ba7840b44311
                                 columnNumber: 15
                             }, this)
                         }, void 0, false, {
                             fileName: "[project]/components/Newsletter.js",
+<<<<<<< HEAD
                             lineNumber: 26,
+=======
+                            lineNumber: 19,
+>>>>>>> 00f052e0bb8777975238adc26112ba7840b44311
                             columnNumber: 11
                         }, this)
                     ]
                 }, void 0, true, {
                     fileName: "[project]/components/Newsletter.js",
+<<<<<<< HEAD
                     lineNumber: 16,
+=======
+                    lineNumber: 13,
+>>>>>>> 00f052e0bb8777975238adc26112ba7840b44311
                     columnNumber: 9
                 }, this)
             ]
@@ -1658,6 +2012,7 @@ __turbopack_context__.s([
     ()=>ProductCard
 ]);
 var __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__ = __turbopack_context__.i("[project]/node_modules/next/dist/server/route-modules/app-page/vendored/ssr/react-jsx-dev-runtime.js [app-ssr] (ecmascript)");
+<<<<<<< HEAD
 var __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$client$2f$app$2d$dir$2f$link$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__ = __turbopack_context__.i("[project]/node_modules/next/dist/client/app-dir/link.js [app-ssr] (ecmascript)");
 var __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$client$2f$image$2d$component$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__$3c$export__Image__as__default$3e$__ = __turbopack_context__.i("[project]/node_modules/next/dist/client/image-component.js [app-ssr] (ecmascript) <export Image as default>");
 (()=>{
@@ -1675,10 +2030,15 @@ var __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist
     e.code = 'MODULE_NOT_FOUND';
     throw e;
 })();
+=======
+var __TURBOPACK__imported__module__$5b$project$5d2f$components$2f$Icons$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__ = __turbopack_context__.i("[project]/components/Icons.js [app-ssr] (ecmascript)");
+var __TURBOPACK__imported__module__$5b$project$5d2f$components$2f$Store$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__ = __turbopack_context__.i("[project]/components/Store.js [app-ssr] (ecmascript)");
+>>>>>>> 00f052e0bb8777975238adc26112ba7840b44311
 "use client";
 ;
 ;
 ;
+<<<<<<< HEAD
 ;
 ;
 ;
@@ -2016,10 +2376,28 @@ function ProductCard({ product: p, variant = "best" }) {
                 }, void 0, false, {
                     fileName: "[project]/components/ProductCard.js",
                     lineNumber: 105,
+=======
+function ProductCard({ p, compact = false }) {
+    const { wishlist, toggleWish, addToCart } = (0, __TURBOPACK__imported__module__$5b$project$5d2f$components$2f$Store$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["useStore"])();
+    const liked = wishlist.includes(p.id);
+    return /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("article", {
+        className: `card group relative flex shrink-0 snap-start items-center gap-3 p-3 ${compact ? "w-[255px]" : "w-[290px] sm:w-[calc(25%-9px)] min-w-[255px]"}`,
+        children: [
+            /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
+                className: "h-[88px] w-[78px] shrink-0 overflow-hidden rounded-lg bg-cream",
+                children: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("img", {
+                    src: `/images/${p.img}.png`,
+                    alt: p.name,
+                    className: "h-full w-full object-cover transition duration-500 group-hover:scale-110"
+                }, void 0, false, {
+                    fileName: "[project]/components/ProductCard.js",
+                    lineNumber: 11,
+>>>>>>> 00f052e0bb8777975238adc26112ba7840b44311
                     columnNumber: 9
                 }, this)
             }, void 0, false, {
                 fileName: "[project]/components/ProductCard.js",
+<<<<<<< HEAD
                 lineNumber: 104,
                 columnNumber: 7
             }, this),
@@ -2029,11 +2407,15 @@ function ProductCard({ product: p, variant = "best" }) {
             }, void 0, false, {
                 fileName: "[project]/components/ProductCard.js",
                 lineNumber: 107,
+=======
+                lineNumber: 10,
+>>>>>>> 00f052e0bb8777975238adc26112ba7840b44311
                 columnNumber: 7
             }, this),
             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
                 className: "min-w-0 flex-1",
                 children: [
+<<<<<<< HEAD
                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$client$2f$app$2d$dir$2f$link$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["default"], {
                         href: href,
                         className: "line-clamp-2 pr-6 text-[13px] font-semibold leading-snug hover:text-forest",
@@ -2083,18 +2465,142 @@ function ProductCard({ product: p, variant = "best" }) {
                     }, void 0, false, {
                         fileName: "[project]/components/ProductCard.js",
                         lineNumber: 112,
+=======
+                    /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("h3", {
+                        className: "text-[12px] font-semibold leading-snug text-forest-dark",
+                        children: p.name
+                    }, void 0, false, {
+                        fileName: "[project]/components/ProductCard.js",
+                        lineNumber: 14,
+                        columnNumber: 9
+                    }, this),
+                    p.rating && /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
+                        className: "mt-0.5 flex items-center gap-1 text-[10px] text-forest-dark/70",
+                        children: [
+                            /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {
+                                className: "flex text-gold",
+                                children: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$components$2f$Icons$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["Star"], {}, void 0, false, {
+                                    fileName: "[project]/components/ProductCard.js",
+                                    lineNumber: 16,
+                                    columnNumber: 124
+                                }, this)
+                            }, void 0, false, {
+                                fileName: "[project]/components/ProductCard.js",
+                                lineNumber: 16,
+                                columnNumber: 91
+                            }, this),
+                            p.rating,
+                            p.reviews && /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {
+                                children: [
+                                    "(",
+                                    p.reviews,
+                                    ")"
+                                ]
+                            }, void 0, true, {
+                                fileName: "[project]/components/ProductCard.js",
+                                lineNumber: 16,
+                                columnNumber: 163
+                            }, this)
+                        ]
+                    }, void 0, true, {
+                        fileName: "[project]/components/ProductCard.js",
+                        lineNumber: 16,
+                        columnNumber: 11
+                    }, this),
+                    /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
+                        className: "mt-1 flex flex-wrap items-baseline gap-1.5",
+                        children: [
+                            /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {
+                                className: "text-[15px] font-bold text-forest-dark",
+                                children: [
+                                    "₹",
+                                    p.price.toLocaleString("en-IN")
+                                ]
+                            }, void 0, true, {
+                                fileName: "[project]/components/ProductCard.js",
+                                lineNumber: 19,
+                                columnNumber: 11
+                            }, this),
+                            /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {
+                                className: "text-[10px] text-forest-dark/50 line-through",
+                                children: [
+                                    "₹",
+                                    p.old.toLocaleString("en-IN")
+                                ]
+                            }, void 0, true, {
+                                fileName: "[project]/components/ProductCard.js",
+                                lineNumber: 20,
+                                columnNumber: 11
+                            }, this),
+                            /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {
+                                className: "rounded bg-sage px-1 text-[9px] font-bold text-forest",
+                                children: [
+                                    p.off,
+                                    "% OFF"
+                                ]
+                            }, void 0, true, {
+                                fileName: "[project]/components/ProductCard.js",
+                                lineNumber: 21,
+                                columnNumber: 11
+                            }, this)
+                        ]
+                    }, void 0, true, {
+                        fileName: "[project]/components/ProductCard.js",
+                        lineNumber: 18,
+                        columnNumber: 9
+                    }, this),
+                    /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("button", {
+                        onClick: addToCart,
+                        className: "mt-1.5 translate-y-1 text-[10px] font-semibold text-gold opacity-0 transition duration-300 group-hover:translate-y-0 group-hover:opacity-100",
+                        children: "+ Add to cart"
+                    }, void 0, false, {
+                        fileName: "[project]/components/ProductCard.js",
+                        lineNumber: 23,
+>>>>>>> 00f052e0bb8777975238adc26112ba7840b44311
                         columnNumber: 9
                     }, this)
                 ]
             }, void 0, true, {
                 fileName: "[project]/components/ProductCard.js",
+<<<<<<< HEAD
                 lineNumber: 108,
+=======
+                lineNumber: 13,
+                columnNumber: 7
+            }, this),
+            /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("button", {
+                "aria-label": "Wishlist",
+                onClick: ()=>toggleWish(p.id),
+                className: `absolute right-2 top-2 transition hover:scale-125 ${liked ? "text-red-500" : "text-forest/40"}`,
+                children: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {
+                    className: liked ? "inline-block animate-pop" : "",
+                    children: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$components$2f$Icons$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["Heart"], {
+                        className: "h-4 w-4",
+                        filled: liked
+                    }, void 0, false, {
+                        fileName: "[project]/components/ProductCard.js",
+                        lineNumber: 26,
+                        columnNumber: 87
+                    }, this)
+                }, String(liked), false, {
+                    fileName: "[project]/components/ProductCard.js",
+                    lineNumber: 26,
+                    columnNumber: 9
+                }, this)
+            }, void 0, false, {
+                fileName: "[project]/components/ProductCard.js",
+                lineNumber: 25,
+>>>>>>> 00f052e0bb8777975238adc26112ba7840b44311
                 columnNumber: 7
             }, this)
         ]
     }, void 0, true, {
         fileName: "[project]/components/ProductCard.js",
+<<<<<<< HEAD
         lineNumber: 103,
+=======
+        lineNumber: 9,
+>>>>>>> 00f052e0bb8777975238adc26112ba7840b44311
         columnNumber: 5
     }, this);
 }
@@ -2111,6 +2617,7 @@ var __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist
 "use client";
 ;
 ;
+<<<<<<< HEAD
 const hidden = {
     up: "translateY(24px)",
     left: "translateX(-32px)",
@@ -2162,6 +2669,37 @@ function Reveal({ children, v = "up", delay = 0, wipe = false, className = "" })
     }, void 0, false, {
         fileName: "[project]/components/Reveal.js",
         lineNumber: 55,
+=======
+function Reveal({ as: Tag = "div", v = "up", delay = 0, className = "", wipe = false, children, ...rest }) {
+    const ref = (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["useRef"])(null);
+    (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["useEffect"])(()=>{
+        const el = ref.current;
+        if (!el) return;
+        const io = new IntersectionObserver(([e])=>{
+            if (e.isIntersecting) {
+                el.classList.add("in");
+                io.disconnect();
+            }
+        }, {
+            threshold: 0.15,
+            rootMargin: "0px 0px -8% 0px"
+        });
+        io.observe(el);
+        return ()=>io.disconnect();
+    }, []);
+    return /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])(Tag, {
+        ref: ref,
+        "data-v": v,
+        style: {
+            "--d": `${delay}ms`
+        },
+        className: `${wipe ? "wipe" : "reveal"} ${className}`,
+        ...rest,
+        children: children
+    }, void 0, false, {
+        fileName: "[project]/components/Reveal.js",
+        lineNumber: 18,
+>>>>>>> 00f052e0bb8777975238adc26112ba7840b44311
         columnNumber: 5
     }, this);
 }
@@ -2235,8 +2773,13 @@ function StoreProvider({ children }) {
         children: children
     }, void 0, false, {
         fileName: "[project]/components/Store.js",
+<<<<<<< HEAD
         lineNumber: 12,
         columnNumber: 5
+=======
+        lineNumber: 8,
+        columnNumber: 10
+>>>>>>> 00f052e0bb8777975238adc26112ba7840b44311
     }, this);
 }
 const useStore = ()=>(0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["useContext"])(Ctx);

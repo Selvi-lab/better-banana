@@ -108,11 +108,17 @@ function useCountdown(start = 8 * 3600 + 42 * 60 + 15) {
     (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$index$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["useEffect"])({
         "useCountdown.useEffect": ()=>{
             const t = setInterval({
+<<<<<<< HEAD
                 "useCountdown.useEffect.t": ()=>{
                     setS({
                         "useCountdown.useEffect.t": (x)=>x > 0 ? x - 1 : start
                     }["useCountdown.useEffect.t"]);
                 }
+=======
+                "useCountdown.useEffect.t": ()=>setS({
+                        "useCountdown.useEffect.t": (x)=>x > 0 ? x - 1 : start
+                    }["useCountdown.useEffect.t"])
+>>>>>>> 00f052e0bb8777975238adc26112ba7840b44311
             }["useCountdown.useEffect.t"], 1000);
             return ({
                 "useCountdown.useEffect": ()=>clearInterval(t)
@@ -132,6 +138,7 @@ function DealsOfDay() {
     _s1();
     const [h, m, s] = useCountdown();
     return /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("section", {
+<<<<<<< HEAD
         className: "container-x py-10",
         children: [
             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$components$2f$Reveal$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["default"], {
@@ -165,6 +172,34 @@ function DealsOfDay() {
                         }, this),
                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
                             className: "flex items-center gap-2",
+=======
+        className: "container-x py-7",
+        children: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
+            className: "flex flex-col gap-5 lg:flex-row lg:items-center",
+            children: [
+                /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$components$2f$Reveal$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["default"], {
+                    v: "left",
+                    className: "shrink-0 lg:w-[200px]",
+                    children: [
+                        /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("h2", {
+                            className: "section-title",
+                            children: "Deals of the Day"
+                        }, void 0, false, {
+                            fileName: "[project]/components/DealsOfDay.js",
+                            lineNumber: 25,
+                            columnNumber: 11
+                        }, this),
+                        /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("p", {
+                            className: "mt-1 text-xs text-forest-dark/80",
+                            children: "Grab these amazing offers!"
+                        }, void 0, false, {
+                            fileName: "[project]/components/DealsOfDay.js",
+                            lineNumber: 26,
+                            columnNumber: 11
+                        }, this),
+                        /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
+                            className: "mt-3 flex items-center gap-1.5",
+>>>>>>> 00f052e0bb8777975238adc26112ba7840b44311
                             children: [
                                 [
                                     h,
@@ -178,6 +213,7 @@ function DealsOfDay() {
                                     s,
                                     "Secs"
                                 ]
+<<<<<<< HEAD
                             ].map(([v, l])=>/*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
                                     className: "w-[55px] rounded-md bg-forest py-2 text-center text-white shadow",
                                     children: [
@@ -196,21 +232,67 @@ function DealsOfDay() {
                                             fileName: "[project]/components/DealsOfDay.js",
                                             lineNumber: 66,
                                             columnNumber: 17
+=======
+                            ].map(([v, l], idx)=>/*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
+                                    className: "flex items-center gap-1.5",
+                                    children: [
+                                        /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
+                                            className: "w-[46px] rounded-md bg-forest py-1 text-center text-white shadow",
+                                            children: [
+                                                /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
+                                                    className: "animate-pop font-serif text-lg font-bold leading-tight",
+                                                    children: v
+                                                }, v, false, {
+                                                    fileName: "[project]/components/DealsOfDay.js",
+                                                    lineNumber: 37,
+                                                    columnNumber: 19
+                                                }, this),
+                                                /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
+                                                    className: "text-[8px]",
+                                                    children: l
+                                                }, void 0, false, {
+                                                    fileName: "[project]/components/DealsOfDay.js",
+                                                    lineNumber: 43,
+                                                    columnNumber: 19
+                                                }, this)
+                                            ]
+                                        }, void 0, true, {
+                                            fileName: "[project]/components/DealsOfDay.js",
+                                            lineNumber: 36,
+                                            columnNumber: 17
+                                        }, this),
+                                        idx < 2 && /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {
+                                            className: "font-bold text-forest",
+                                            children: "."
+                                        }, void 0, false, {
+                                            fileName: "[project]/components/DealsOfDay.js",
+                                            lineNumber: 45,
+                                            columnNumber: 29
+>>>>>>> 00f052e0bb8777975238adc26112ba7840b44311
                                         }, this)
                                     ]
                                 }, l, true, {
                                     fileName: "[project]/components/DealsOfDay.js",
+<<<<<<< HEAD
                                     lineNumber: 55,
+=======
+                                    lineNumber: 35,
+>>>>>>> 00f052e0bb8777975238adc26112ba7840b44311
                                     columnNumber: 15
                                 }, this))
                         }, void 0, false, {
                             fileName: "[project]/components/DealsOfDay.js",
+<<<<<<< HEAD
                             lineNumber: 49,
+=======
+                            lineNumber: 29,
+>>>>>>> 00f052e0bb8777975238adc26112ba7840b44311
                             columnNumber: 11
                         }, this)
                     ]
                 }, void 0, true, {
                     fileName: "[project]/components/DealsOfDay.js",
+<<<<<<< HEAD
                     lineNumber: 36,
                     columnNumber: 9
                 }, this)
@@ -224,22 +306,40 @@ function DealsOfDay() {
                 delay: 150,
                 children: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
                     className: "w-full rounded-2xl border border-forest/10 bg-white/70 p-4 shadow-sm",
+=======
+                    lineNumber: 24,
+                    columnNumber: 9
+                }, this),
+                /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$components$2f$Reveal$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["default"], {
+                    v: "right",
+                    delay: 150,
+                    className: "min-w-0 flex-1 rounded-xl border border-forest/10 bg-white/60 px-3 py-2 shadow-sm",
+>>>>>>> 00f052e0bb8777975238adc26112ba7840b44311
                     children: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$components$2f$Carousel$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["default"], {
                         step: 0.9,
                         children: __TURBOPACK__imported__module__$5b$project$5d2f$components$2f$data$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["deals"].map((d)=>/*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$components$2f$ProductCard$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["default"], {
                                 p: d
                             }, d.id, false, {
                                 fileName: "[project]/components/DealsOfDay.js",
+<<<<<<< HEAD
                                 lineNumber: 80,
+=======
+                                lineNumber: 57,
+>>>>>>> 00f052e0bb8777975238adc26112ba7840b44311
                                 columnNumber: 15
                             }, this))
                     }, void 0, false, {
                         fileName: "[project]/components/DealsOfDay.js",
+<<<<<<< HEAD
                         lineNumber: 78,
+=======
+                        lineNumber: 55,
+>>>>>>> 00f052e0bb8777975238adc26112ba7840b44311
                         columnNumber: 11
                     }, this)
                 }, void 0, false, {
                     fileName: "[project]/components/DealsOfDay.js",
+<<<<<<< HEAD
                     lineNumber: 76,
                     columnNumber: 9
                 }, this)
@@ -252,6 +352,20 @@ function DealsOfDay() {
     }, void 0, true, {
         fileName: "[project]/components/DealsOfDay.js",
         lineNumber: 32,
+=======
+                    lineNumber: 50,
+                    columnNumber: 9
+                }, this)
+            ]
+        }, void 0, true, {
+            fileName: "[project]/components/DealsOfDay.js",
+            lineNumber: 23,
+            columnNumber: 7
+        }, this)
+    }, void 0, false, {
+        fileName: "[project]/components/DealsOfDay.js",
+        lineNumber: 22,
+>>>>>>> 00f052e0bb8777975238adc26112ba7840b44311
         columnNumber: 5
     }, this);
 }
@@ -344,10 +458,15 @@ function Header() {
                         children: [
                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {
                                 className: "grid h-12 w-12 place-items-center rounded-full border-2 border-forest bg-white text-forest transition-transform duration-500 hover:rotate-[360deg]",
+<<<<<<< HEAD
                                 children: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("img", {
                                     className: "h-6 w-6",
                                     src: "/banners/logo.png",
                                     alt: "logo"
+=======
+                                children: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$components$2f$Icons$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["LeafLogo"], {
+                                    className: "h-7 w-7"
+>>>>>>> 00f052e0bb8777975238adc26112ba7840b44311
                                 }, void 0, false, {
                                     fileName: "[project]/components/Header.js",
                                     lineNumber: 37,
