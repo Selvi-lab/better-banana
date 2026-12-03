@@ -1,0 +1,7 @@
+{
+  "version": 3,
+  "sources": [],
+  "sections": [
+    {"offset": {"line": 9, "column": 0}, "map": {"version":3,"sources":["file:///F:/ECOMMERCES/Admin/BANAFIBRE-Admin-Management-Pages/banafibre/app/admin/page.js"],"sourcesContent":["const [active, setActive] = useState(\"Dashboard\");"],"names":["active","setActive","useState"],"mappings":"AAAA,MAAM,CAACA,QAAQC,UAAU,GAAGC,SAAS"}},
+    {"offset": {"line": 21, "column": 0}, "map": {"version":3,"sources":["file:///F:/ECOMMERCES/Admin/BANAFIBRE-Admin-Management-Pages/banafibre/app/icon.png.mjs%20(structured%20image%20object)"],"sourcesContent":["import src from \"IMAGE\";\nexport default { src, width: 1292, height: 1218 }\n"],"names":["src","width","height"],"mappings":";;;;AAAA;;uCACe;IAAEA,KAAAA,gIAAG;IAAEC,OAAO;IAAMC,QAAQ;AAAK"}}]
+}

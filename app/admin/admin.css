@@ -1,0 +1,1938 @@
+@import url("https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Playfair+Display:wght@600;700&display=swap");
+
+/* =========================================
+   1. GLOBAL ADMIN STYLES
+========================================= */
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+.admin-shell {
+  min-height: 100vh;
+  background: #f8f7e9;
+  color: #172416;
+  font-family: "DM Sans", Arial, sans-serif;
+  display: flex;
+}
+
+.admin-shell button,
+.admin-shell input,
+.admin-shell select {
+  font-family: inherit;
+}
+
+/* =========================================
+   2. SIDEBAR
+========================================= */
+
+.admin-sidebar {
+  width: 224px;
+  flex: 0 0 224px;
+  background: linear-gradient(180deg, #103b13, #082d0d);
+  color: #fff;
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+  position: sticky;
+  top: 0;
+  height: 100vh;
+  overflow-y: auto;
+  overflow-x: hidden;
+  scrollbar-width: thin;
+  scrollbar-color: #6e9560 #103b13;
+  z-index: 20;
+}
+
+.admin-brand {
+  min-height: 130px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-decoration: none;
+  color: #fff;
+  border-bottom: 1px solid #ffffff1b;
+  gap: 3px;
+  flex-shrink: 0;
+}
+
+.brand-leaf {
+  font-size: 36px;
+  color: #d9ee8a;
+  line-height: 1;
+}
+
+.admin-brand strong {
+  font-family: "Playfair Display", serif;
+  font-size: 23px;
+  letter-spacing: 0.5px;
+}
+
+.admin-brand em {
+  font-size: 11px;
+  color: #e4edb2;
+}
+
+/* =========================================
+   3. SIDEBAR NAVIGATION (dark sidebar only)
+   NOTE: scoped under .admin-sidebar so light
+   text colors do NOT leak into main content
+========================================= */
+
+.admin-nav {
+  padding: 12px 9px;
+  display: block;
+  flex: 1;
+}
+
+.nav-group {
+  margin-top: 3px;
+}
+
+.nav-group summary {
+  list-style: none;
+}
+
+.nav-group summary::-webkit-details-marker {
+  display: none;
+}
+
+.nav-item {
+  border: 0;
+  background: transparent;
+  text-align: left;
+  padding: 11px 10px;
+  border-radius: 9px;
+  display: flex;
+  align-items: center;
+  gap: 11px;
+  width: 100%;
+  font: 500 12px "DM Sans", sans-serif;
+  cursor: pointer;
+  white-space: nowrap;
+  transition: 0.2s ease;
+  text-decoration: none;
+}
+
+.nav-item > span {
+  font-size: 17px;
+  width: 19px;
+  text-align: center;
+  flex-shrink: 0;
+}
+
+.nav-item small {
+  margin-left: auto;
+  font-size: 18px;
+  transition: transform 0.2s ease;
+}
+
+.nav-group[open] > .nav-item small {
+  transform: rotate(180deg);
+}
+
+.nav-subitems {
+  display: grid;
+  padding: 3px 0 8px 28px;
+  gap: 2px;
+}
+
+.nav-subitem {
+  text-decoration: none;
+  font-size: 11px;
+  padding: 7px 9px;
+  border-radius: 6px;
+  line-height: 1.3;
+  transition: all 0.2s ease;
+}
+
+/* ---- Dark sidebar colors ---- */
+
+.admin-sidebar .nav-item {
+  color: #f3f6e9;
+}
+
+.admin-sidebar .nav-item:hover {
+  background: #ffffff19;
+}
+
+.admin-sidebar .nav-item.active {
+  background: #dff29a;
+  color: #143e13;
+  font-weight: 800;
+}
+
+.admin-sidebar .nav-subitem {
+  color: #dce8d2;
+}
+
+.admin-sidebar .nav-subitem:hover {
+  background: #ffffff20;
+  color: #e4f59d;
+  padding-left: 13px;
+}
+
+.admin-sidebar .nav-subitem.selected {
+  background: #ffffff20;
+  color: #e4f59d;
+  font-weight: 800;
+  border-left: 2px solid #dff29a;
+}
+
+/* =========================================
+   3B. NAV ITEMS INSIDE MAIN CONTENT
+   (Management Overview - light background)
+   This is the FIX for invisible text/icons
+========================================= */
+
+.admin-main .nav-group {
+  margin-top: 0;
+  background: #fffdf5;
+  border: 1px solid #e5e0ca;
+  border-radius: 12px;
+  overflow: hidden;
+  transition: border-color 0.25s ease, box-shadow 0.25s ease;
+}
+
+.admin-main .nav-group:hover,
+.admin-main .nav-group[open] {
+  border-color: #78916b;
+  box-shadow: 0 6px 18px #173d2b12;
+}
+
+.admin-main .nav-item {
+  color: #173d2b;
+  font-size: 13px;
+  font-weight: 700;
+  padding: 18px 15px;
+  border-radius: 0;
+  opacity: 1;
+}
+
+.admin-main .nav-item > span {
+  display: grid;
+  place-items: center;
+  width: 40px;
+  height: 40px;
+  flex: 0 0 40px;
+  background: #edf2e9;
+  color: #365d3c;
+  border-radius: 10px;
+  font-size: 19px;
+  transition: all 0.25s ease;
+}
+
+.admin-main .nav-item:hover {
+  background: #f6f7ea;
+}
+
+.admin-main .nav-item:hover > span {
+  background: #173d2b;
+  color: #e5efc7;
+}
+
+.admin-main .nav-item small {
+  color: #b18a47;
+}
+
+.admin-main .nav-item.active {
+  background: #edf2dc;
+  color: #143e13;
+  font-weight: 800;
+}
+
+.admin-main .nav-subitems {
+  padding: 4px 12px 12px 67px;
+  border-top: 1px solid #eee9d8;
+  background: #fffef9;
+}
+
+.admin-main .nav-subitem {
+  color: #365d3c;
+  font-size: 12px;
+  font-weight: 500;
+  opacity: 1;
+}
+
+.admin-main .nav-subitem:hover {
+  background: #edf2e9;
+  color: #173d2b;
+  padding-left: 13px;
+}
+
+.admin-main .nav-subitem.selected {
+  background: #edf2dc;
+  color: #143e13;
+  font-weight: 800;
+  border-left: 2px solid #78916b;
+}
+
+/* =========================================
+   4. SIDEBAR PROMO
+========================================= */
+
+.sidebar-promo {
+  margin-top: auto;
+  min-height: 180px;
+  flex-shrink: 0;
+  background:
+    linear-gradient(
+      0deg,
+      #0a2b0c 5%,
+      #0a2b0cdb 60%,
+      #0a2b0c22
+    ),
+    url("/banners/fabrics.jpg") center/cover;
+  padding: 20px 15px 10px;
+  text-align: center;
+  color: #e8f1ad;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.sidebar-promo span {
+  font: italic 24px "Playfair Display", serif;
+  line-height: 1.1;
+}
+
+.sidebar-promo b {
+  font: italic 13px "Playfair Display", serif;
+  margin-top: 7px;
+}
+
+.sidebar-promo img {
+  width: 95px;
+  height: 80px;
+  object-fit: contain;
+  margin-top: 6px;
+}
+
+/* =========================================
+   5. MAIN CONTENT
+========================================= */
+
+.admin-main {
+  flex: 1;
+  min-width: 0;
+}
+
+.admin-content {
+  padding: 18px 22px 10px;
+  max-width: 1800px;
+  margin: auto;
+}
+
+/* =========================================
+   6. TOP HEADER
+========================================= */
+
+.admin-topbar {
+  height: 64px;
+  background: #fffdf4d9;
+  border-bottom: 1px solid #e8e5d4;
+  display: flex;
+  align-items: center;
+  padding: 0 24px;
+  gap: 24px;
+  position: sticky;
+  top: 0;
+  z-index: 10;
+  backdrop-filter: blur(12px);
+}
+
+.menu-toggle {
+  border: 0;
+  background: #f0f1e6;
+  border-radius: 10px;
+  width: 38px;
+  height: 38px;
+  font-size: 20px;
+  color: #153f18;
+  cursor: pointer;
+  flex-shrink: 0;
+  transition: 0.2s;
+}
+
+.menu-toggle:hover {
+  background: #dfe9cf;
+}
+
+/* =========================================
+   7. SEARCH BAR
+========================================= */
+
+.admin-search {
+  height: 38px;
+  width: min(390px, 48%);
+  border-radius: 30px;
+  background: #f0eee2;
+  display: flex;
+  align-items: center;
+  padding: 0 14px;
+  gap: 10px;
+  color: #173d19;
+}
+
+.admin-search span {
+  font-size: 23px;
+}
+
+.admin-search input {
+  border: 0;
+  outline: 0;
+  background: transparent;
+  width: 100%;
+  font: 13px "DM Sans", sans-serif;
+  color: #263323;
+  min-width: 0;
+}
+
+.admin-search input::placeholder {
+  color: #8b907e;
+}
+
+/* =========================================
+   8. TOP ACTIONS
+========================================= */
+
+.top-actions {
+  margin-left: auto;
+  display: flex;
+  align-items: center;
+  gap: 24px;
+  position: relative;
+}
+
+.notification {
+  border: 0;
+  background: transparent;
+  color: #16441b;
+  font-size: 23px;
+  position: relative;
+  cursor: pointer;
+}
+
+.notification i {
+  position: absolute;
+  right: -5px;
+  top: -5px;
+  background: #df2525;
+  color: #fff;
+  font: 700 9px Arial;
+  border-radius: 20px;
+  padding: 3px 5px;
+}
+
+.notice-pop {
+  position: absolute;
+  right: 0;
+  top: 42px;
+  background: white;
+  padding: 13px 17px;
+  border-radius: 10px;
+  box-shadow: 0 8px 25px #203b201c;
+  font-size: 12px;
+  white-space: nowrap;
+  z-index: 30;
+}
+
+/* Admin Profile */
+
+.admin-profile {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+}
+
+.avatar {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  background: #d8e7bc;
+  color: #17421a;
+  display: grid;
+  place-items: center;
+  font-weight: 800;
+  flex-shrink: 0;
+}
+
+.admin-profile b,
+.admin-profile small {
+  display: block;
+}
+
+.admin-profile b {
+  font-size: 13px;
+}
+
+.admin-profile small {
+  font-size: 10px;
+  color: #72796b;
+  margin-top: 2px;
+}
+
+.admin-profile > span {
+  font-size: 14px;
+}
+
+/* =========================================
+   9. PAGE HEADING
+========================================= */
+
+.page-heading {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  margin-bottom: 15px;
+}
+
+.page-heading h1 {
+  font-size: 23px;
+  margin: 0;
+  font-weight: 800;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.page-heading h1 span {
+  color: #23662a;
+  font-size: 28px;
+}
+
+.page-heading p {
+  margin: 3px 0 0 38px;
+  font-size: 11px;
+  color: #51594a;
+}
+
+.page-heading select,
+.panel-title select {
+  background: #fffdf5;
+  border: 1px solid #e8e1c9;
+  border-radius: 9px;
+  padding: 9px 12px;
+  color: #273c20;
+  font: 600 11px "DM Sans", sans-serif;
+  outline: none;
+}
+
+/* =========================================
+   10. DASHBOARD METRIC CARDS
+========================================= */
+
+.metric-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 12px;
+}
+
+.metric-card {
+  height: 108px;
+  border: 1px solid #e6dfbd;
+  border-radius: 12px;
+  background: #fffbea;
+  box-shadow: 0 2px 4px #344b1b0d;
+  display: flex;
+  align-items: center;
+  padding: 14px;
+  position: relative;
+  overflow: hidden;
+  gap: 13px;
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.metric-card:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 7px 18px #344b1b16;
+}
+
+.metric-card.green {
+  background: #edf2dc;
+}
+
+.metric-icon {
+  height: 58px;
+  width: 58px;
+  flex: 0 0 58px;
+  border-radius: 50%;
+  display: grid;
+  place-items: center;
+  background: #14511c;
+  color: white;
+  font-size: 28px;
+  font-weight: 700;
+  box-shadow: inset 0 0 0 5px #ffffff12;
+}
+
+.metric-info {
+  display: flex;
+  flex-direction: column;
+  z-index: 1;
+  min-width: 0;
+}
+
+.metric-info > span {
+  font-size: 12px;
+  color: #20291d;
+}
+
+.metric-info strong {
+  font-size: 22px;
+  line-height: 1.4;
+  white-space: nowrap;
+}
+
+.metric-info small {
+  color: #247333;
+  font-size: 10px;
+  font-weight: 800;
+}
+
+.spark {
+  position: absolute;
+  width: 40%;
+  height: 34px;
+  right: 10px;
+  bottom: 8px;
+  overflow: visible;
+}
+
+.spark path {
+  fill: none;
+  stroke: #2b7b36;
+  stroke-width: 2.2;
+  stroke-linecap: round;
+}
+
+/* =========================================
+   11. STATUS CARDS
+========================================= */
+
+.status-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr)) 1.8fr;
+  gap: 12px;
+  margin-top: 11px;
+}
+
+.status-card {
+  min-height: 82px;
+  border-radius: 12px;
+  border: 1px solid #e5d8ec;
+  padding: 12px;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  background: #f1e6f7;
+}
+
+.status-card.mint {
+  background: #eaf2d9;
+  border-color: #d9e5c6;
+}
+
+.status-card.orange {
+  background: #fff0d6;
+  border-color: #f1dfb9;
+}
+
+.status-icon {
+  width: 43px;
+  height: 43px;
+  border-radius: 50%;
+  display: grid;
+  place-items: center;
+  background: #5b20a7;
+  color: #fff;
+  font-size: 23px;
+  flex: 0 0 43px;
+}
+
+.mint .status-icon {
+  background: #bfe4a5;
+  color: #18511b;
+}
+
+.orange .status-icon {
+  background: #f9d98d;
+  color: #285c1b;
+}
+
+.status-card div {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  min-width: 0;
+}
+
+.status-card div span {
+  font-size: 11px;
+  white-space: nowrap;
+}
+
+.status-card div strong {
+  font-size: 22px;
+}
+
+.status-card > a {
+  margin-left: auto;
+  align-self: flex-end;
+  text-decoration: none;
+  color: #234d23;
+  font-size: 11px;
+  font-weight: 700;
+  white-space: nowrap;
+}
+
+/* =========================================
+   12. STORE BANNER
+========================================= */
+
+.store-banner {
+  height: 90px;
+  min-height: 90px;
+  width: 100%;
+  border-radius: 12px;
+  overflow: hidden;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 5px 12px 5px 18px;
+  background: linear-gradient(100deg, #edf4bd, #dce9a1);
+  text-decoration: none;
+  color: #173e16;
+  position: relative;
+}
+
+.store-banner-content {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 2px;
+  z-index: 2;
+}
+
+.store-banner-content b {
+  font-family: "Playfair Display", serif;
+  font-size: 17px;
+  font-weight: 700;
+}
+
+.store-banner-content span {
+  font-size: 10px;
+  line-height: 1.2;
+  color: #263d20;
+}
+
+.store-banner-content strong {
+  font-size: 9px;
+  background: #16491d;
+  color: white;
+  padding: 4px 12px;
+  border-radius: 20px;
+  margin-top: 2px;
+}
+
+.store-banner img {
+  width: 48%;
+  height: 85px;
+  object-fit: contain;
+  object-position: right center;
+}
+
+/* =========================================
+   13. MANAGEMENT OVERVIEW
+========================================= */
+
+.management-overview {
+  margin: 25px 0 20px;
+  color: #173d2b;
+}
+
+.management-heading {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 16px;
+  gap: 12px;
+}
+
+.management-heading h2 {
+  font-size: 19px;
+  color: #173d2b;
+  margin: 0 0 5px;
+  font-weight: 800;
+}
+
+.management-heading p {
+  color: #727967;
+  font-size: 11px;
+  margin: 0;
+}
+
+.management-heading > span {
+  background: #eaf0e5;
+  color: #365d3c;
+  padding: 7px 13px;
+  border-radius: 20px;
+  font-size: 11px;
+  font-weight: 700;
+  white-space: nowrap;
+}
+
+/* Management Card Grid */
+
+.management-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 13px;
+  align-items: start; /* open submenu mathadha cards ah stretch panna koodadhu */
+}
+
+/* Individual Management Card */
+
+.management-card {
+  min-height: 88px;
+  min-width: 0;
+  padding: 15px;
+  background: #fffdf5;
+  border: 1px solid #e5e0ca;
+  border-radius: 12px;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  text-decoration: none;
+  color: #173d2b;
+  position: relative;
+  overflow: hidden;
+  opacity: 1;
+  transition:
+    transform 0.25s ease,
+    box-shadow 0.25s ease,
+    border-color 0.25s ease,
+    background 0.25s ease;
+}
+
+.management-card:hover {
+  transform: translateY(-4px);
+  background: #fffef9;
+  border-color: #78916b;
+  box-shadow: 0 8px 22px #173d2b12;
+}
+
+.management-card:focus-visible {
+  outline: 2px solid #78916b;
+  outline-offset: 3px;
+}
+
+/* Management Icon */
+
+.management-card-icon {
+  width: 45px;
+  height: 45px;
+  flex: 0 0 45px;
+  display: grid;
+  place-items: center;
+  background: #edf2e9;
+  color: #365d3c;
+  border-radius: 11px;
+  font-size: 21px;
+  transition: all 0.25s ease;
+}
+
+.management-card:hover .management-card-icon {
+  background: #173d2b;
+  color: #e5efc7;
+  transform: scale(1.06);
+}
+
+/* Management Text */
+
+.management-card-info {
+  flex: 1;
+  min-width: 0;
+}
+
+.management-card-info h3 {
+  font-size: 13px;
+  margin: 0 0 5px;
+  font-weight: 700;
+  line-height: 1.4;
+  color: #173d2b;
+}
+
+.management-card-info p {
+  font-size: 10px;
+  color: #899080;
+  margin: 0;
+  line-height: 1.4;
+}
+
+/* Management Arrow */
+
+.management-arrow {
+  font-size: 19px;
+  color: #b18a47;
+  transition: transform 0.2s ease;
+}
+
+.management-card:hover .management-arrow {
+  transform: translateX(4px);
+  color: #173d2b;
+}
+
+/* =========================================
+   14. CHART GRID
+========================================= */
+
+.chart-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 14px;
+  margin-top: 16px;
+}
+
+/* =========================================
+   15. COMMON PANEL
+========================================= */
+
+.panel {
+  background: #fffdf5;
+  border: 1px solid #dcd7bd;
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 2px 3px #293e160d;
+  min-width: 0;
+}
+
+.panel-title {
+  min-height: 39px;
+  background: #104217;
+  color: #fff;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  padding: 0 13px;
+}
+
+.panel-title > b {
+  font-size: 13px;
+  display: flex;
+  align-items: center;
+  gap: 9px;
+}
+
+.panel-title > b span {
+  font-size: 19px;
+}
+
+.panel-title select {
+  padding: 5px 8px;
+  background: #245b26;
+  border: 0;
+  color: white;
+}
+
+.panel-title button,
+.panel-title > a {
+  border: 0;
+  background: transparent;
+  color: #fff;
+  font: 600 10px "DM Sans", sans-serif;
+  cursor: pointer;
+  text-decoration: none;
+  white-space: nowrap;
+}
+
+.panel-title button:hover,
+.panel-title > a:hover {
+  color: #e4edb2;
+}
+
+/* =========================================
+   16. SALES ANALYTICS CHART
+========================================= */
+
+.trend-svg {
+  display: block;
+  width: 100%;
+  height: 158px;
+  padding: 8px 12px 0;
+}
+
+.chart-grid line {
+  stroke: #e8e5d7;
+  stroke-width: 1;
+}
+
+.chart-label {
+  font: 10px Arial;
+  fill: #364032;
+}
+
+.chart-value {
+  font: 700 10px Arial;
+  fill: #193f1b;
+}
+
+.chart-area {
+  fill: #b7d994;
+  opacity: 0.35;
+}
+
+.chart-line {
+  fill: none;
+  stroke: #15551d;
+  stroke-width: 2.5;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+
+.chart-dot {
+  fill: #15551d;
+  stroke: #fff;
+  stroke-width: 1.5;
+}
+
+/* =========================================
+   17. MONTHLY REVENUE CHART
+========================================= */
+
+.panel:has(.bar-chart) {
+  position: relative;
+}
+
+.revenue-scale {
+  position: absolute;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  height: 120px;
+  margin: 12px 0 0 9px;
+  color: #46503e;
+  font-size: 9px;
+}
+
+.bar-chart {
+  height: 158px;
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-around;
+  padding: 10px 13px 9px 35px;
+  gap: 5px;
+}
+
+.bar-column {
+  height: 100%;
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+  align-items: center;
+  gap: 7px;
+  min-width: 0;
+}
+
+.bar-track {
+  height: 125px;
+  width: 100%;
+  display: flex;
+  align-items: flex-end;
+  border-bottom: 1px solid #dedbc9;
+  background: repeating-linear-gradient(
+    to top,
+    transparent 0,
+    transparent 30px,
+    #ece9dd 31px,
+    #ece9dd 32px
+  );
+}
+
+.bar {
+  width: min(25px, 72%);
+  margin: auto auto 0;
+  background: #104817;
+  border-radius: 4px 4px 0 0;
+  transition: height 0.4s ease;
+}
+
+.bar-column > span {
+  font-size: 9px;
+  color: #303b2b;
+}
+
+/* =========================================
+   18. RECENT ORDERS AND BEST PRODUCTS
+========================================= */
+
+.bottom-grid {
+  display: grid;
+  grid-template-columns: 1.04fr 1fr;
+  gap: 14px;
+  margin-top: 16px;
+}
+
+/* =========================================
+   19. TABLE STYLES
+========================================= */
+
+.table-wrap {
+  overflow-x: auto;
+  width: 100%;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  text-align: left;
+  white-space: nowrap;
+}
+
+th,
+td {
+  padding: 8px 10px;
+  border-bottom: 1px solid #eee9d8;
+  font-size: 10px;
+}
+
+th {
+  font-size: 10px;
+  color: #343b2e;
+  font-weight: 800;
+  background: #faf8ed;
+}
+
+td {
+  color: #20271e;
+}
+
+tbody tr {
+  transition: background 0.2s ease;
+}
+
+tbody tr:hover {
+  background: #f4f5e9;
+}
+
+tbody tr:last-child td {
+  border-bottom: 0;
+}
+
+/* =========================================
+   20. ORDER STATUS BADGES
+========================================= */
+
+.status-pill {
+  padding: 4px 9px;
+  border-radius: 20px;
+  font-size: 9px;
+  font-weight: 700;
+  display: inline-block;
+}
+
+.delivered,
+.success {
+  background: #d8efc9;
+  color: #246327;
+}
+
+.processing {
+  background: #ffe0ad;
+  color: #945009;
+}
+
+.shipped {
+  background: #d5e7ff;
+  color: #1c4b85;
+}
+
+.pending {
+  background: #ffe3c4;
+  color: #98500a;
+}
+
+.confirmed {
+  background: #e7d8fa;
+  color: #572b90;
+}
+
+.active,
+.published,
+.in-stock {
+  background: #d8efc9;
+  color: #246327;
+}
+
+.out-of-stock,
+.cancelled,
+.failed,
+.reported {
+  background: #fae0dc;
+  color: #a43a2c;
+}
+
+.low-stock,
+.unread {
+  background: #fff0d6;
+  color: #945009;
+}
+
+.read,
+.inactive {
+  background: #eceee7;
+  color: #5b6256;
+}
+
+.empty {
+  padding: 15px;
+  font-size: 12px;
+  color: #777d6d;
+  text-align: center;
+}
+
+/* =========================================
+   21. BEST SELLING PRODUCTS
+========================================= */
+
+.best-products {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  padding: 10px 8px 12px;
+}
+
+.best-product {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  padding: 2px 7px;
+  border-right: 1px solid #e9e4d5;
+  position: relative;
+  gap: 5px;
+  min-width: 0;
+}
+
+.best-product:last-child {
+  border: 0;
+}
+
+.best-product img {
+  width: 100%;
+  height: 91px;
+  object-fit: contain;
+  border-radius: 8px;
+  background: #f6f0df;
+  transition: transform 0.3s ease;
+}
+
+.best-product:hover img {
+  transform: scale(1.06);
+}
+
+.best-product > b {
+  font-size: 10px;
+  line-height: 1.25;
+  min-height: 26px;
+}
+
+.best-product > strong {
+  font-size: 10px;
+  color: #8b2820;
+}
+
+.rank {
+  position: absolute;
+  top: 5px;
+  left: 10px;
+  background: #e72c20;
+  color: #fff;
+  border-radius: 5px;
+  padding: 2px 5px;
+  font-size: 9px;
+  font-weight: 800;
+  z-index: 1;
+}
+
+/* =========================================
+   22. MODULE PAGE BREADCRUMB
+========================================= */
+
+.back-dashboard {
+  color: #1b4a20;
+  text-decoration: none;
+  font-size: 12px;
+  font-weight: 700;
+  white-space: nowrap;
+}
+
+.breadcrumb {
+  font-size: 11px;
+  color: #7b806f;
+  margin: 2px 0 13px;
+}
+
+.breadcrumb a {
+  color: #28642c;
+  text-decoration: none;
+}
+
+.breadcrumb a:hover {
+  text-decoration: underline;
+}
+
+/* =========================================
+   23. PRIMARY AND SECONDARY BUTTONS
+========================================= */
+
+.primary-action {
+  border: 0;
+  border-radius: 8px;
+  background: #16491d;
+  color: #fff;
+  padding: 10px 15px;
+  font: 700 11px "DM Sans", sans-serif;
+  cursor: pointer;
+  transition: background 0.2s ease, transform 0.2s ease;
+}
+
+.primary-action:hover {
+  background: #23652b;
+  transform: translateY(-1px);
+}
+
+.secondary-action {
+  border: 1px solid #d9d7c8;
+  background: #fff;
+  color: #354331;
+  border-radius: 8px;
+  padding: 9px 14px;
+  font: 600 11px "DM Sans", sans-serif;
+  cursor: pointer;
+}
+
+.secondary-action:hover {
+  background: #f1f3e8;
+}
+
+/* =========================================
+   24. MODULE STATISTICS
+========================================= */
+
+.module-stats {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 12px;
+  margin: 16px 0;
+}
+
+.module-stats article {
+  background: #fffdf5;
+  border: 1px solid #e4dfca;
+  border-radius: 10px;
+  padding: 13px 15px;
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+  min-width: 0;
+}
+
+.module-stats small {
+  font-size: 10px;
+  color: #727967;
+}
+
+.module-stats strong {
+  font-size: 17px;
+  color: #19451d;
+  overflow-wrap: anywhere;
+}
+
+/* =========================================
+   25. MANAGEMENT DATA TABLE
+========================================= */
+
+.data-panel {
+  margin-top: 14px;
+}
+
+.data-panel .table-wrap {
+  min-height: 180px;
+}
+
+.data-panel th,
+.data-panel td {
+  padding: 12px 13px;
+  font-size: 11px;
+}
+
+.record-count {
+  font-size: 10px;
+  color: #e3edcf;
+}
+
+/* Table Action Buttons */
+
+.table-action {
+  border: 0;
+  background: #eaf1df;
+  color: #24592a;
+  border-radius: 5px;
+  padding: 5px 8px;
+  margin-right: 5px;
+  font-size: 10px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.table-action:hover {
+  background: #d5e6c5;
+}
+
+.table-action.danger {
+  background: #fae8e2;
+  color: #a43a2c;
+}
+
+.table-action.danger:hover {
+  background: #f5d1c9;
+}
+
+/* =========================================
+   26. ENTRY FORM
+========================================= */
+
+.entry-form {
+  background: #fffdf5;
+  border: 1px solid #dfdbc7;
+  border-radius: 12px;
+  padding: 16px;
+  margin: 14px 0;
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 12px;
+}
+
+.entry-form h3 {
+  grid-column: 1/-1;
+  margin: 0;
+  color: #19451d;
+  font-size: 15px;
+}
+
+.entry-form label {
+  font-size: 10px;
+  font-weight: 700;
+  color: #47513f;
+  display: grid;
+  gap: 5px;
+}
+
+.entry-form input {
+  border: 1px solid #dedbc9;
+  border-radius: 7px;
+  padding: 10px;
+  background: #fffefa;
+  outline-color: #9cbd78;
+  font: 12px "DM Sans", sans-serif;
+  min-width: 0;
+  width: 100%;
+}
+
+.entry-form input:focus {
+  border-color: #78916b;
+  box-shadow: 0 0 0 3px #78916b20;
+}
+
+.form-actions {
+  grid-column: 1/-1;
+  display: flex;
+  justify-content: flex-end;
+  gap: 8px;
+}
+
+/* =========================================
+   27. INLINE NOTIFICATION
+========================================= */
+
+.inline-notice {
+  background: #edf5e4;
+  border: 1px solid #d4e6c3;
+  color: #245b2b;
+  border-radius: 8px;
+  padding: 10px 13px;
+  font-size: 11px;
+  margin: 12px 0;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.inline-notice button {
+  border: 0;
+  background: transparent;
+  color: inherit;
+  font-size: 18px;
+  cursor: pointer;
+}
+
+/* =========================================
+   28. DATABASE HINT
+========================================= */
+
+.module-hint {
+  margin-top: 14px;
+  padding: 12px 14px;
+  background: #f0f1e5;
+  border-radius: 8px;
+  color: #66705d;
+  font-size: 10px;
+  line-height: 1.5;
+}
+
+.module-hint b {
+  color: #315a2e;
+}
+
+/* =========================================
+   29. MODULE PLACEHOLDER
+========================================= */
+
+.module-placeholder {
+  min-height: 55vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+}
+
+.module-placeholder > span {
+  font-size: 45px;
+}
+
+.module-placeholder h2 {
+  color: #15441b;
+}
+
+.module-placeholder p {
+  font-size: 13px;
+  color: #697263;
+}
+
+.module-placeholder button {
+  border: 0;
+  border-radius: 7px;
+  background: #16491d;
+  color: #fff;
+  padding: 10px 17px;
+  cursor: pointer;
+}
+
+/* =========================================
+   30. TABLET RESPONSIVE
+========================================= */
+
+@media (max-width: 1100px) {
+
+  .admin-sidebar {
+    width: 205px;
+    flex-basis: 205px;
+  }
+
+  .metric-card {
+    padding: 10px;
+    gap: 8px;
+  }
+
+  .metric-icon {
+    width: 48px;
+    height: 48px;
+    flex-basis: 48px;
+  }
+
+  .metric-info strong {
+    font-size: 18px;
+  }
+
+  .status-grid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+
+  .store-banner {
+    grid-column: 1/-1;
+  }
+
+  .management-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .best-product img {
+    height: 75px;
+  }
+}
+
+/* =========================================
+   31. MOBILE RESPONSIVE
+========================================= */
+
+@media (max-width: 760px) {
+
+  /* Sidebar */
+
+  .admin-sidebar {
+    position: fixed;
+    left: -240px;
+    top: 0;
+    bottom: 0;
+    width: 224px;
+    height: 100vh;
+    flex-basis: 224px;
+    transition: left 0.25s ease;
+    box-shadow: 8px 0 25px #0002;
+    overflow-y: auto;
+  }
+
+  .admin-sidebar.open {
+    left: 0;
+  }
+
+  .admin-nav {
+    display: block;
+  }
+
+  /* Header */
+
+  .admin-topbar {
+    height: 58px;
+    padding: 0 12px;
+    gap: 9px;
+  }
+
+  .admin-search {
+    width: auto;
+    flex: 1;
+    min-width: 0;
+  }
+
+  .top-actions {
+    gap: 12px;
+  }
+
+  .admin-profile > div:not(.avatar),
+  .admin-profile > span {
+    display: none;
+  }
+
+  .avatar {
+    width: 34px;
+    height: 34px;
+  }
+
+  /* Content */
+
+  .admin-content {
+    padding: 15px 12px;
+  }
+
+  .page-heading {
+    gap: 10px;
+    align-items: flex-start;
+  }
+
+  .page-heading h1 {
+    font-size: 20px;
+  }
+
+  .page-heading p {
+    font-size: 10px;
+    margin-left: 0;
+  }
+
+  .page-heading select {
+    padding: 8px 6px;
+  }
+
+  /* Metric Cards */
+
+  .metric-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 8px;
+  }
+
+  .metric-card {
+    height: 94px;
+  }
+
+  .metric-info > span {
+    font-size: 10px;
+  }
+
+  .metric-info strong {
+    font-size: 17px;
+  }
+
+  .metric-icon {
+    height: 43px;
+    width: 43px;
+    flex-basis: 43px;
+    font-size: 21px;
+  }
+
+  .spark {
+    width: 38%;
+  }
+
+  /* Status Cards */
+
+  .status-grid {
+    grid-template-columns: 1fr 1fr;
+    gap: 8px;
+  }
+
+  .status-card {
+    min-height: 76px;
+    padding: 9px;
+    gap: 7px;
+  }
+
+  .status-icon {
+    width: 35px;
+    height: 35px;
+    flex-basis: 35px;
+    font-size: 18px;
+  }
+
+  .status-card div span {
+    font-size: 9px;
+  }
+
+  .status-card div strong {
+    font-size: 19px;
+  }
+
+  .status-card > a {
+    font-size: 9px;
+  }
+
+  .store-banner {
+    grid-column: 1/-1;
+  }
+
+  /* Management Overview */
+
+  .management-overview {
+    margin: 21px 0 17px;
+  }
+
+  .management-heading h2 {
+    font-size: 17px;
+  }
+
+  .management-heading p {
+    font-size: 10px;
+  }
+
+  .management-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 9px;
+  }
+
+  .management-card {
+    min-height: 80px;
+    padding: 10px;
+    gap: 8px;
+  }
+
+  .management-card-icon {
+    width: 36px;
+    height: 36px;
+    flex-basis: 36px;
+    font-size: 18px;
+  }
+
+  .management-card-info h3 {
+    font-size: 11px;
+  }
+
+  .management-card-info p {
+    font-size: 9px;
+  }
+
+  .management-arrow {
+    font-size: 15px;
+  }
+
+  .admin-main .nav-item {
+    padding: 12px 10px;
+    font-size: 11px;
+    gap: 8px;
+  }
+
+  .admin-main .nav-item > span {
+    width: 32px;
+    height: 32px;
+    flex-basis: 32px;
+    font-size: 16px;
+  }
+
+  .admin-main .nav-subitems {
+    padding: 4px 8px 10px 14px;
+  }
+
+  .admin-main .nav-subitem {
+    font-size: 11px;
+  }
+
+  /* Charts and Tables */
+
+  .chart-grid,
+  .bottom-grid {
+    grid-template-columns: 1fr;
+    gap: 12px;
+    margin-top: 12px;
+  }
+
+  .trend-svg {
+    height: 145px;
+  }
+
+  .bar-chart {
+    height: 145px;
+  }
+
+  .best-product img {
+    height: 85px;
+  }
+
+  .best-product > b {
+    font-size: 9px;
+  }
+
+  /* Module Pages */
+
+  .module-stats {
+    gap: 7px;
+  }
+
+  .module-stats article {
+    padding: 10px;
+  }
+
+  .module-stats strong {
+    font-size: 13px;
+  }
+
+  .entry-form {
+    grid-template-columns: 1fr;
+  }
+
+  .entry-form h3,
+  .form-actions {
+    grid-column: 1;
+  }
+
+  .back-dashboard {
+    font-size: 10px;
+  }
+
+  .data-panel th,
+  .data-panel td {
+    padding: 9px 10px;
+  }
+
+  .admin-footer {
+    font-size: 9px;
+  }
+}
+
+/* =========================================
+   32. SMALL MOBILE
+========================================= */
+
+@media (max-width: 390px) {
+
+  .admin-content {
+    padding-left: 9px;
+    padding-right: 9px;
+  }
+
+  .metric-card {
+    padding: 8px;
+    gap: 6px;
+  }
+
+  .metric-icon {
+    height: 36px;
+    width: 36px;
+    flex-basis: 36px;
+    font-size: 18px;
+  }
+
+  .metric-info strong {
+    font-size: 15px;
+  }
+
+  .management-grid {
+    gap: 7px;
+  }
+
+  .management-card {
+    padding: 8px;
+    gap: 6px;
+  }
+
+  .management-card-icon {
+    width: 32px;
+    height: 32px;
+    flex-basis: 32px;
+    font-size: 16px;
+  }
+
+  .management-card-info h3 {
+    font-size: 10px;
+  }
+
+  .management-card-info p {
+    font-size: 8px;
+  }
+
+  .best-products {
+    padding: 8px 3px;
+  }
+
+  .best-product {
+    padding: 2px 4px;
+  }
+
+  .best-product img {
+    height: 65px;
+  }
+
+  .admin-footer {
+    gap: 8px;
+    flex-wrap: wrap;
+  }
+}
+
+/* =========================================
+   33. ACCESSIBILITY
+========================================= */
+
+@media (prefers-reduced-motion: reduce) {
+  .admin-shell *,
+  .admin-shell *::before,
+  .admin-shell *::after {
+    scroll-behavior: auto !important;
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
